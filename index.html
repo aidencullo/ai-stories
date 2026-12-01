@@ -7,9 +7,12 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <p><label>Language <select onchange="location=this.value"><option value="./" selected>English</option><option value="fr/">Français</option><option value="es/">Español</option></select></label></p>
+    <div id="google_translate_element"></div>
+    <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:"en"},"google_translate_element");}</script>
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <h1>Against AI</h1>
     <p>A blog about testing AI. I try out AI chatbots and write up what happens.</p>
-    <p><a href="fr/">Français</a> | <a href="es/">Español</a></p>
 
     <h2>Posts</h2>
     <p><a href="posts/023-polybuzz/">Trying PolyBuzz</a> — Dec 1, 2026</p>
