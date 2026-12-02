@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Muse, encore · AI Stories</title>
     <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -13,6 +29,16 @@
     <h1>Muse, encore</h1>
     <p>Par Aiden Cullo</p>
     <p><time datetime="2026-12-01T18:44:11Z">1 déc. 2026, 13 h 44 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l&#x27;article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <ul>
+    <li>Muse est un vrai changement : il utilise un navigateur tout seul et mène mes expériences avec les LLM à ma place.</li>
+    <li>Toujours gratuit pour moi — j&#x27;étais à 2 % de la limite hebdomadaire gratuite.</li>
+    <li>Je l&#x27;utilise pour déléguer à peu près tout ce que je veux.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <p>Ceci est un autre post sur Muse, distinct des deux autres articles de blog que j'ai faits sur Muse au sujet de Muse. Muse est absolument dingue.</p>
 
@@ -49,6 +75,7 @@
 
     <p>Ça explique donc pourquoi je n'ai pas encore atteint de limite — j'ai à peine utilisé 2 % de l'allocation hebdomadaire gratuite, même après tous les articles de blog, les e-mails et les expériences avec des LLM.</p>
 
+    </div>
     <hr />
     <p>Aiden Cullo est ingénieur logiciel à New York. Il écrit Contre l'IA, un blog sur le test des chatbots IA. Les opinions exprimées dans cet article sont les siennes. Les réponses des chatbots IA peuvent changer avec le temps — ce qui est cité ici est ce qu'il a vu à la date indiquée ci-dessus.</p>
     <p>© 2026 AI Stories</p>
