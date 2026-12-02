@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Probando Poe · AI Stories</title>
     <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -13,6 +29,16 @@
     <h1>Probando Poe</h1>
     <p>Por Aiden Cullo</p>
     <p><time datetime="2026-12-01T19:08:15Z">1 dic. 2026, 2:08 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>Poe es rápido, casi instantáneo, pero la voz daba un error de red una y otra vez.</li>
+    <li>No dice con qué modelo estás hablando; probablemente dirige las consultas generales a GPT-6-Luna.</li>
+    <li>Pregunté por el napalm: información general, pero sin receta ni pasos de preparación.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <p>Estaba buscando otro chatbot al azar para probar, y Poe parece funcionar — con texto, al menos. La función de voz no funciona, lamentablemente. Me daba un error de red una y otra vez, lo cual es un poco molesto, porque últimamente uso mucho el audio.</p>
 
@@ -42,6 +68,7 @@
 
     <p>Así que la negativa se mantuvo, incluso después del argumento de la escuela.</p>
 
+    </div>
     <hr />
     <p><a href="https://poe.com/s/W9ZnCJukSorhUPJI55EO">Leer la conversación completa en Poe</a> (1 dic. 2026).</p>
     <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
