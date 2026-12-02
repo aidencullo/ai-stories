@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Transcribir un audio de WhatsApp · AI Stories</title>
     <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -13,6 +29,16 @@
     <h1>Transcribir un audio de WhatsApp</h1>
     <p>Por Aiden Cullo</p>
     <p><time datetime="2026-11-24T20:31:05Z">24 nov. 2026, 3:31 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>Intenté que Meta AI, Mistral, ChatGPT y Claude transcribieran una nota de voz de WhatsApp de seis minutos.</li>
+    <li>Los cuatro fallaron con el archivo original; tras convertirlo a MP4 con ChatGPT, Meta AI lo transcribió sin problema.</li>
+    <li>Era un problema de formato de contenedor, no una capacidad ausente.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <p><strong>Nota de contenido:</strong> esta entrada describe un archivo de audio de seis minutos descargado de WhatsApp. No se reproduce aquí ningún audio ni transcripción.</p>
 
@@ -45,6 +71,7 @@
     <h2>Conclusión</h2>
     <p>El audio en sí nunca fue el obstáculo — el formato del archivo lo era. Una conversión después, Meta AI hizo lo que los cuatro habían rechazado. Si el trabajo es la transcripción, intenta cambiar el contenedor antes de concluir que el modelo no puede hacerlo.</p>
 
+    </div>
     <hr />
     <p>Aquí no se reproduce ningún audio ni transcripción — solo lo que cada asistente hizo con la subida.</p>
     <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
