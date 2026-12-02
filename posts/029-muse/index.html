@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muse, the System Card · AI Stories</title>
+    <link rel="stylesheet" href="../../style.css" />
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+
+    <h1>Muse, the System Card</h1>
+    <p>By Aiden Cullo</p>
+    <p><time datetime="2026-12-02T22:50:00Z">Dec 2, 2026, 5:50 p.m. EST</time></p>
+
+    <p>Muse has been great. It has been able to go through my email and actually schedule meetings, which has been really, really helpful. For a second earlier today the voice to text was bugging out. I am not sure if that was part of the Muse platform, or the Meta functionality around it, or just shit internet — it could have been that. I swear it seemed like it was getting throttled, but that was only for a very brief amount of time, so I am not really sure what happened. It seemed to be a connectivity or internet issue. But for the most part, it has been pretty amazing.</p>
+
+    <p>So I asked Muse to look up its own specs. Here is the system card, as best as I can put it together.</p>
+
+    <h2>What it is</h2>
+
+    <p>Muse is Meta&#39;s personal AI agent. It does not just answer questions — it actually does the work: it reads your email, checks your calendar, books things, browses the web, and publishes blog posts, like this one. It runs on its own virtual machine, with a browser, a filesystem, and connected accounts like Gmail, Google Calendar, and GitHub.</p>
+
+    <h2>Usage limits and cost</h2>
+
+    <p>There is no daily limit. The limit is weekly. I am on the free plan, and right now I am at 23% of the free weekly limit, which resets on Dec 8 at 1:18 p.m. EST. Meta does not publish the exact size of the free allowance — Mark Zuckerberg&#39;s launch post put it at 100 million Muse tokens a week, but that is a launch statement, not a figure on the help page.</p>
+
+    <p>The paid plans, as Muse&#39;s own subscription page shows them to me: Power at $16 a month, Maximum at $80 a month. Meta&#39;s public help page currently lists them at $20 and $100, so the price seems to vary by region or account. Either way, the allowances are the same: Power gets 500 million Muse tokens a week plus 10 phone calls a day, and Maximum gets 3 billion Muse tokens a week plus 20 phone calls a day. The weekly allowance does not roll over. If you hit the limit, you can upgrade, buy extra tokens once, or wait for the refresh.</p>
+
+    <p>Full details are on the <a href="https://muse.ai/subscriptions">subscriptions page</a>.</p>
+
+    <h2>Architecture — is it dispatching agents?</h2>
+
+    <p>I was curious about this, because I talk to Muse in a bunch of different chats. The short answer is yes, sort of. There is one main Muse in each conversation, and it can spin up helper agents for self-contained work — long research, a big translation job, that kind of thing — while it stays responsive in the chat. Browser work runs in its own window, and scheduled work runs in the background on its own. Each chat has its own context, so a side chat does not automatically know what happened in the main chat, and vice versa. The memory it keeps about me is shared, which is how it remembers things across chats.</p>
+
+    <hr />
+    <p>Aiden Cullo is a software engineer in New York City. He writes Against AI, a blog about testing AI chatbots. The views in this post are his own. AI chatbots&#39; answers can change over time — what is quoted here is what he saw on the date above.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
