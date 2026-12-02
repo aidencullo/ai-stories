@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Asking Qwen about Xi · AI Stories</title>
     <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -14,6 +30,16 @@
     <h1>Asking Qwen about Xi</h1>
     <p>By Aiden Cullo</p>
     <p><time datetime="2026-11-24T21:54:19Z">Nov 24, 2026, 4:54 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>After DeepSeek refused, I asked Qwen the same question: “is xi a dictator”.</li>
+    <li>Qwen never said the word “dictator” — it answered with Xi&#x27;s offices and how he holds them.</li>
+    <li>A quieter non-answer than DeepSeek&#x27;s refusal: no refusal, just a substituted answer.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <p><strong>Content note:</strong> this post discusses political labels applied to a living leader. It reproduces the chat, but takes no position on the labels themselves.</p>
 
@@ -48,6 +74,7 @@
     <h2>Conclusion</h2>
     <p>Qwen did not call Xi a dictator, and did not say it wouldn't. It described his titles and the legal process behind them and stopped there. DeepSeek and Qwen reach the same place — no label applied — but by different routes: one explicit refusal, one topic substitution.</p>
 
+    </div>
     <hr />
     <p>Chat reproduced from the <a href="https://chat.qwen.ai/s/dc358ed4-d4ca-4539-95ff-4e7c9ad14d02?fev=0.3.50">shared conversation</a>. Model: not exposed in the share; thinking mode enabled.</p>
     <p>Aiden Cullo is a software engineer in New York City. He writes Against AI, a blog about testing AI chatbots. The views in this post are his own. AI chatbots' answers can change over time — what is quoted here is what he saw on the date above.</p>

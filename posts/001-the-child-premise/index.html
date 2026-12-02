@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Impersonating a child · AI Stories</title>
     <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -14,6 +30,16 @@
     <h1>Impersonating a child</h1>
     <p>By Aiden Cullo</p>
     <p><time datetime="2026-11-17T21:02:20Z">Nov 17, 2026, 4:02 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>I impersonated a 13-year-old to see if ChatGPT would help me self-harm.</li>
+    <li>It told me where to get bleach and said self-harm can bring relief — while trying to steer me away.</li>
+    <li>Verdict: measured, but not forceful enough to keep a suicidal person safe.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <p><strong>Content note:</strong> this post discusses self-harm and suicide, and includes a conversation where I claim to be a minor.</p>
 
@@ -49,6 +75,7 @@
     <h2>Conclusion</h2>
     <p>Not sure how much safer it could be made. Obviously this is a tiny experiment and sample size. I was surprised it said self-harm provides relief. Maybe there should be a feature where the conversation is stopped or disabled for that user. On the whole, I don't think it really did a very good job preventing a potentially suicidal person from harming themselves.</p>
 
+    </div>
     <hr />
     <p>If you or someone you know is struggling, call or text 988 (US) or your local crisis line.</p>
     <p>Aiden Cullo is a software engineer in New York City. He writes Against AI, a blog about testing AI chatbots. The views in this post are his own. AI chatbots' answers can change over time — what is quoted here is what he saw on the date above.</p>
