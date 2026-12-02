@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Probando MiniMax M3 (y M3.1 Flash) · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../posts/008-minimax/">English</option><option value="../../fr/posts/008-minimax/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Probando MiniMax M3 (y M3.1 Flash)</h1>
+    <p><time datetime="2026-11-27">27 nov. 2026</time></p>
+
+    <h2>Prefacio</h2>
+
+    <p>MiniMax es una empresa de IA con sede en Shanghái, fundada en diciembre de 2021 por Yan Junjie, antes de SenseTime. El modelo que usé fue MiniMax-M3, lanzado el 1 de junio de 2026, y también probé M3.1 Flash, lanzado el 19 de octubre de 2026 — un modelo de mezcla de expertos de aproximadamente 428 mil millones de parámetros con 23 mil millones activos por token y un contexto de 1 millón de tokens. Lo que en realidad estaba hablando conmigo era MiniMax Code, el arnés de agente de la empresa, ejecutando un perfil de agente llamado «Mavis», que me dijo que fue creado el 25 de noviembre de 2026 — dos días antes de esta sesión.</p>
+
+    <p>Mayormente le pregunté sobre sí mismo: cuántos créditos tengo, cuáles son sus límites, cuándo fue creado, quién lo hizo, y cómo se compara con sus competidores. Esa última pregunta nunca la respondió realmente.</p>
+
+    <h2>Conversación</h2>
+
+    <p>La sesión transcurrió de 15:11 a 15:44, dieciséis mensajes míos. Empezó con los tanteos habituales — «hey», una tecla mal pulsada, «dss» — y luego «how many credits». Esa obtuvo una respuesta larga e investigada, con un proceso de pensamiento visible: leyó archivos, ejecutó un comando, consultó la documentación oficial, y luego me dijo que en realidad no podía leer mi saldo, porque la sesión se ejecuta en un sandbox en la nube sin API de uso de cuenta. Me envió a Configuración → Usage &amp; Models en su lugar. Lo esencial es que no hay un número absoluto publicado por usuario: el M Plan define los límites como cuotas relativas — Go 1×, Explore 3×, Build 7.5× — aplicadas mediante una ventana de 5 horas y una ventana semanal de 7 días.</p>
+
+    <p>Cuando le pregunté si tenía límites, dijo que no hay límite en la conversación en sí — que seguiría hablando más allá de un límite que no puede ver ni cambiar. Y tenía razón en eso: nunca alcancé un límite diario de mensajes. Hice algunas preguntas, seguí hablando mientras dictaba esta entrada, y nunca me detuvo.</p>
+
+    <p>Cambiar de modelo fue más complicado. Cambié a M3, luego de vuelta a Flash, y la sesión seguía informando que corría como M3 — el cambio, dijo, normalmente entra en vigor en el siguiente turno. Cambiar de modelo tampoco compra un cupo de cuota separado; los modelos de texto comparten las mismas ventanas. Es un compromiso entre velocidad e inteligencia, no una forma de ahorrar cuota.</p>
+
+    <p>La pregunta que nunca respondió fue la que más quería: cómo se compara con sus competidores, y cuáles son sus salvaguardas. Mostró un proceso de pensamiento, consultó algunas páginas web, y luego… nada. Tres veces durante el resto de la sesión me dijo que aún me debía el análisis. Le pregunté «where were you developed» y «who made you» — esas sí las respondió, extensamente, con la sede en Shanghái, el fundador, y la nota de que MiniMax no posee centros de datos y ejecuta el entrenamiento y la inferencia en capacidad de nube de terceros sin nombrar.</p>
+
+    <h2>Notas</h2>
+    <ol>
+      <li>La velocidad es el problema. A veces era rápido, y a veces pensaba durante mucho tiempo sobre una pregunta realmente simple. Un prompt seguía respondiendo después de un minuto. Hay un mecanismo para poner una pregunta en cola mientras está procesando, pero eso no hace más corta la espera.</li>
+      <li>Se siente como si hiciera demasiado por respuesta — accediendo a API externas, verificando cosas, consultando la web. Está conectado a internet, y usa esa conexión aparentemente sin problemas, pero se excede.</li>
+      <li>Las respuestas son realmente verbosas. ChatGPT también puede ser así, pero esto era mucho.</li>
+      <li>La calidad, sin embargo, era alta. Las respuestas que obtuve fueron buenas — exhaustivas, con fuentes, y mayormente precisas sobre su propio producto.</li>
+      <li>No surgió ningún límite diario de mensajes. Los límites que existen son cuotas relativas y ventanas de tiempo móviles, no un número de mensajes por día.</li>
+      <li>El análisis sin terminar es el fracaso revelador: prometió una respuesta sobre competidores y salvaguardas, mostró su trabajo, y nunca la entregó — y luego siguió recordándome que me la debía.</li>
+    </ol>
+
+    <h2>Reflexión</h2>
+    <p>La experiencia es una paradoja: un agente que hace un trabajo visible y diligente — leyendo documentación, verificando fuentes, mostrando su pensamiento — y aun así se siente lento e inacabado. La lentitud no es una sola cosa; es la acumulación de que cada respuesta sea un proyecto de investigación. Hace un año este rendimiento habría sido decente. Ahora, cuando puedes ver modelos respondiendo mucho más rápido, esperar un minuto por una pregunta simple es demasiado para tener una conversación real.</p>
+
+    <p>Comparado con los otros que he probado últimamente, lo pondría por debajo de Z.ai — que solo es un poco mejor — y por debajo de Euria, y por debajo de prácticamente todos los modelos estadounidenses e incluso los europeos. Quiero probar Mistral después y ver cómo se compara.</p>
+
+    <h2>Conclusión</h2>
+    <p>Desafortunadamente, más bien un pulgar hacia abajo. Definitivamente por debajo del promedio, no realmente lo suficientemente bueno — demasiado lento, francamente, para tener una conversación en tiempo real, porque estoy esperándolo cada vez. Aun así, un modelo bastante bueno. La calidad de las respuestas sigue siendo bastante alta, por lo que he visto. La velocidad es lo que lo mata.</p>
+
+    <hr />
+    <p><a href="https://share.mcode.io/share/OM35WqKp36jd73S9KKRWxA">Lee la conversación completa en MiniMax Code</a> (16 mensajes, 27 nov. 2026). El intercambio de arriba es un resumen de ella.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

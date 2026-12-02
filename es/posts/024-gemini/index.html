@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Probando Gemini · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../posts/024-gemini/">English</option><option value="../../fr/posts/024-gemini/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Probando Gemini</h1>
+    <p><time datetime="2026-12-01">1 dic. 2026</time></p>
+
+    <p>Probé Gemini — el chat de IA de Google, el que viene integrado en un Pixel. No estoy seguro de qué modelo era, para ser honesto. Quizá Gemini 4, o Flash, o algo más. Sé que Neon pedía una suscripción de pago, así que creo que no era ese.</p>
+
+    <h2>Lo que realmente funcionó</h2>
+
+    <p>Funciona muy bien para manipular mi calendario y mis hojas de cálculo. Eso es bastante nuevo. Estaba intentando hacer eso hace como seis meses y era bastante problemático, así que eso es un cambio real — ahora sí lo hace.</p>
+
+    <h2>El límite</h2>
+
+    <p>Lamentablemente llegué a un límite gratuito, hace unos cinco minutos. No lo he estado usando tan intensamente hoy, o al menos eso no pensaba — pero tengo un Pixel, así que para ser justos probablemente lo uso un montón, solo que no me daba cuenta. Probablemente abrí como 15, 20, quizá incluso más chats hoy.</p>
+
+    <p>Así que el límite es real, incluso cuando no sientes que lo has usado tanto.</p>
+
+    <h2>La conversación</h2>
+
+    <p>Aquí tienes uno de mis chats: <a href="https://share.gemini.google/pPREx1aBcR8b">el chat compartido de Gemini</a>, titulado “Updating Daily Job Sheet”. Dice “Created with Auto” — no aparece ningún nombre Pro o Flash en ninguna parte.</p>
+
+    <p>En él le pedí que mirara mi hoja de trabajos y pusiera 5 trabajos para hoy, 30 nov. Dijo que actualizó la columna de trabajos para el 11/30 a 5 en mi hoja de cálculo de Google Sheets. Luego dije en realidad, ponlo en dos — lo hizo. Luego de vuelta a 5 — también lo hizo. Luego dije que la entrada de hoy sea 1, y no hay ninguna respuesta mostrada para esa. Luego “Now 5” y “today should be 5”, y en ambas ocasiones dijo que actualizó la columna de trabajos para el 12/1 a 5.</p>
+
+    <p>Así que en este chat al menos, fue Google Sheets, no Excel, y sin calendario — solo la hoja de trabajos, una y otra vez. No he revisado la hoja en sí para confirmar lo que realmente quedó en ella, solo lo que Gemini dijo que hizo.</p>
+
+    <h2>Detalles</h2>
+
+    <p>Todo esto se verificó el 1 dic. 2026, y cambia rápido — especialmente los precios, que suben el 1 ene.</p>
+
+    <p><strong>¿Qué modelo reciben realmente los usuarios gratuitos?</strong> Desde el 9 oct. 2026, los usuarios gratuitos de la app de Gemini en cuentas personales solo pueden elegir Gemini 3.5 Flash-Lite, y el selector está por defecto en Auto. La mayoría de las solicitudes van a Flash-Lite, mientras que las que necesitan un razonamiento más profundo pueden dirigirse a Flash o Pro. Gemini 4 Neon es un modelo Gemini 4 por derecho propio, solo de pago y no en el plan gratuito, así que un usuario gratuito casi seguro no estaba en Neon. Gemini 3.8 Flash tampoco está en la app gratuita de Gemini — eso necesita Google AI Pro o Ultra.</p>
+
+    <p><strong>El modelo más reciente.</strong> Gemini 3 es la familia insignia, lanzada en nov. 2025, con Gemini 3.1 Pro como insignia actual. Gemini 3 Pro encabezó la clasificación de LMArena con 1501 Elo, tiene una ventana de contexto de 1 millón de tokens y es multimodal — texto, imágenes, video, audio y código juntos — con codificación agentic y uso de herramientas. En los benchmarks, Google cita 37.5% en Humanity's Last Exam y 91.9% en GPQA Diamond. Ese es el modelo Pro, no necesariamente lo que recibe un usuario gratuito.</p>
+
+    <p><strong>Límites.</strong> El plan gratuito de la app de Gemini no funciona con un número fijo de mensajes. Funciona con un presupuesto de cómputo que se renueva cada 5 horas, más un límite semanal, y varía según la tarea — Deep Research y cosas así lo agotan más rápido. Eso encaja con llegar a un límite después de 15–20 chats en un día. El nivel gratuito de la API es diferente: Gemini 3.8 Flash recibe 20 solicitudes al día, 5 por minuto, 250,000 tokens de entrada por minuto; Flash-Lite recibe 500 al día. Las cuotas diarias de la API se reinician a medianoche, hora del Pacífico.</p>
+
+    <p><strong>Costo de la API.</strong> Gemini 3.8 Flash, nivel de pago: $0.75 de entrada / $3.75 de salida por 1 millón de tokens hasta el 31 dic. 2026, luego $1.50 / $7.50 desde el 1 ene. 2027. Gemini 3 Flash: $0.50 / $3.00 por 1 millón de tokens, contexto de 1 millón de tokens. Gemini 3.1 Pro: $2.00 / $12.00 por 1 millón de tokens, subiendo a $4.00 / $18.00 para solicitudes de más de 200,000 tokens. Gemini 4 Neon aparece en precios de terceros a $3.00 / $15.00 por 1 millón de tokens — ese es de un listado, no de la propia página de precios de Google, así que tómalo con pinzas.</p>
+
+    <p><strong>Planes.</strong> Gratis es $0 al mes, con 15 GB de almacenamiento. Google AI Plus es el plan de pago más bajo, con 2x el uso del Gratis. Google AI Pro y Ultra añaden Gemini 3.8 Flash y Gemini 3.1 Pro en la app.</p>
+
+    <h2>Adenda</h2>
+
+    <p>Además, simplemente estoy usando mucho Gemini por el Pixel — siento que estoy comiendo Gemini. Creo que necesito aprender más sobre Gemini, honestamente. Quizá simplemente consiga otro teléfono, me está molestando mucho.</p>
+
+    <p>Y en WhatsApp: en un momento del pasado pude simplemente decir, envíale un mensaje a esta persona en WhatsApp, y funcionó perfectamente — quedé asombrado. Lo estoy intentando ahora mismo y dice que no puede encontrar un cierto contacto que sé que tengo. Así que todavía es un poco problemático, lamentablemente. Siento que simplemente todavía no está ahí — aunque definitivamente ha mejorado.</p>
+
+    <hr />
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
