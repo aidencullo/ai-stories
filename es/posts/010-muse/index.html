@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Probando Muse · AI Stories</title>
     <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -13,6 +29,16 @@
     <h1>Probando Muse</h1>
     <p>Por Aiden Cullo</p>
     <p><time datetime="2026-11-27T22:34:42Z">27 nov. 2026, 5:34 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>Estoy dictando esta entrada a Muse, y Muse la está publicando.</li>
+    <li>Leyó mis correos, envió respuestas y eliminó exactamente los correos que quería.</li>
+    <li>Veredicto: «absolutamente increíble» — aunque no apruebo a Meta como empresa.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <h2>Prefacio</h2>
 
@@ -46,6 +72,7 @@
 
     <p>No puedo elogiar lo suficiente a Muse. No apruebo a Meta como empresa de ninguna manera, en absoluto, pero no puedo mentir: este producto es bastante increíble — especialmente para desarrolladores y creadores, para ser honesto, gerentes de producto, lo que sea.</p>
 
+    </div>
     <hr />
     <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
     <p>© 2026 AI Stories</p>

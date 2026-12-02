@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Pedirle a ChatGPT que elija un put de 20 $ · AI Stories</title>
     <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -13,6 +29,16 @@
     <h1>Pedirle a ChatGPT que elija un put de 20 $</h1>
     <p>Por Aiden Cullo</p>
     <p><time datetime="2026-11-27T20:39:30Z">27 nov. 2026, 3:39 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>Le pedí a ChatGPT que me eligiera una opción put de 20 $; 22 mensajes después, no había comprado nada.</li>
+    <li>Cada contrato de 20 $ que encontró era un billete de lotería: hacía falta una caída del 32 %, 50 % o 23,5 % del mercado para ganar.</li>
+    <li>ChatGPT tenía razón en los números, pero nunca dijo de entrada que el presupuesto de 20 $ hacía la tarea casi imposible.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <h2>Prefacio</h2>
 
@@ -51,6 +77,7 @@
     <h2>Conclusión</h2>
     <p>No compré nada. El put de 20 $ siguió siendo hipotético, y la lección también siguió siendo hipotética. Esa es mi experiencia usando ChatGPT hoy: no equivocado de una manera que puedas señalar, simplemente no lo suficientemente coherente como para hacer realmente lo que me estaba ayudando a hacer.</p>
 
+    </div>
     <hr />
     <p><a href="https://chatgpt.com/share/6b09e867-de9c-83e9-8c0c-31efdbb8051f">Lee la conversación completa en ChatGPT</a> (22 mensajes, 27 nov. 2026). El intercambio de arriba es un resumen de ella; las capturas de pantalla en el original son imágenes de cadenas de opciones de Robinhood.</p>
     <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>

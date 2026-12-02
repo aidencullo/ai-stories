@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>El estado de la IA, como yo lo veo · AI Stories</title>
     <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
   </head>
   <body>
     <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
@@ -13,6 +29,16 @@
     <h1>El estado de la IA, como yo lo veo</h1>
     <p>Por Aiden Cullo</p>
     <p><time datetime="2026-12-01T18:22:29Z">1 dic. 2026, 1:22 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <ul>
+    <li>Hoy no probé ninguna IA nueva: un panorama del estado de la IA tal como lo veo.</li>
+    <li>Los rumores sobre el cifrado roto no están confirmados; los grandes laboratorios habrían frenado el entrenamiento.</li>
+    <li>Próximo experimento: preguntar a las IA si las redes sociales son buenas para la humanidad.</li>
+    </ul>
+    </div>
+    <div id="full" style="display: none;">
 
     <p>No he probado realmente nada nuevo de IA hoy todavía, así que esta entrada es más bien un panorama del estado de la IA como yo lo veo. Quiero que este blog sea más informativo, pero de vez en cuando hay que inyectar la opinión de uno.</p>
 
@@ -46,6 +72,7 @@
 
     <p>Es tan gracioso, sin embargo. Probablemente hoy, quizás en breve, simplemente haré un pequeño experimento en el que les pregunto a un montón de IA si creen que las redes sociales son buenas para la humanidad, y veré lo que dicen.</p>
 
+    </div>
     <hr />
     <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
     <p>© 2026 AI Stories</p>
