@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>None of Them Can Read My Git Dashboard · AI Stories</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+
+    <h1>None of Them Can Read My Git Dashboard</h1>
+    <p>By Aiden Cullo</p>
+    <p><time datetime="2026-12-03T21:13:00Z">Dec 3, 2026, 4:13 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>I asked a bunch of chatbots to visit my Git dashboard and grab the commit count off it, and every single one failed.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>This is going to be a really quick one. I tried various chatbots, and I tried to get them to just visit a site and grab info off it. And they all can&#39;t. And I don&#39;t understand why.</p>
+
+    <p>The site is <a href="https://git.aidencullo.com">git.aidencullo.com</a>, my GitHub commit dashboard. All I wanted was the commit count.</p>
+
+    <p>Meta AI: I tried again this time — the site is not reachable for me.</p>
+
+    <p>ChatGPT: I tried accessing it, no. I checked, but the website is visible to the web, look up — page content is exposed to the browser reader. I don&#39;t know what that means.</p>
+
+    <p>Claude: I can fetch pages, but I can&#39;t run a full browser on this site. It returns no contents to my fetch beyond its title, so I can&#39;t see the commit count.</p>
+
+    <p>Mistral: I couldn&#39;t get the commit count, but here&#39;s what happened. The site homepage loads, but only returns a joke line — &#34;just keep swimming&#34; through GitHub history, with no data. What? It&#39;s getting confused because of the title of the website. It happens to be git.aidencullo.com, but still.</p>
+
+    <p>Yeah, pretty much all of them — Mistral, Claude — they didn&#39;t work.</p>
+
+    <p>For what it&#39;s worth, the reason is probably that the dashboard is a client-side app: the page itself is mostly an empty shell, and the commit data only loads afterwards, in the browser, from GitHub. A chatbot that just fetches the page never runs that part, so all it sees is the title — and the koi pond loading screen, which is where Mistral&#39;s &#34;just keep swimming&#34; line comes from.</p>
+
+    </div>
+    <p><a href="../035-gemini-chrome/">&#8592; Previous post</a></p>
+
+    <hr />
+    <p>Aiden Cullo is a software engineer in New York City who writes Against AI. The views here are his own.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
