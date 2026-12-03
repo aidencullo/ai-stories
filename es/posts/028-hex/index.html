@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Probando Hex · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/028-hex/">English</option><option value="../../../fr/posts/028-hex/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Probando Hex</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-02T22:48:00Z">2 dic. 2026, 5:48 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Hex es una app gratuita y de código abierto de voz a texto, sin cuenta, suscripción ni límite diario, que transcribe localmente en tu máquina, y como ahora dicto todo, sus transcripciones han sido bastante perfectas, con un historial de 7 días de hasta 10,000 entradas capaz de recuperar una grabación perdida.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Hex es una app de voz a texto. Acabo de empezar a usarla — hoy y ayer, creo. Vi una recomendación de usarla en algún lugar. Creo que fue el propio OpenCode recomendándola.</p>
+    <p>La voz a texto es realmente, realmente importante para mí, porque acabo de empezar a dictar todo. Si estoy programando, o si estoy publicando un blog, o simplemente la mayoría de las interacciones con las IA y demás, simplemente preferiría hacer voz a texto. O honestamente, simplemente preferiría hacer voz directamente, en realidad, si puedo. A veces hablo con ChatGPT.</p>
+    <p>Hex es genial. Las transcripciones han sido bastante perfectas. Definitivamente es tan bueno como Whisper. Es muy fácil de usar, y estoy muy contento con él. Fácil de configurar. Tienes tu historial de lo que estás diciendo, así que incluso en un momento perdí una grabación o una transcripción y pude recuperarla.</p>
+
+    <h2>El límite de uso</h2>
+    <p>No sabía cuál era el límite de uso diario, así que lo investigué. La respuesta es: no hay ninguno. Hex es gratuito y de código abierto, con licencia MIT, sin cuenta, sin suscripción y sin límite de palabras. Transcribe localmente en tu propia máquina — la primera ejecución descarga un modelo de habla, unos 731 MB para el recomendado en inglés, y después de eso nada sale de tu máquina para la transcripción. Así que no hay límite diario que alcanzar, porque no hay ningún servidor contando tus palabras.</p>
+    <p>Esa función de historial que me gustaba también es parte de esto: Hex guarda el texto pegado correctamente durante siete días, hasta 10,000 entradas o 16 MB, eliminando primero las entradas más antiguas. Así es como recuperé mi transcripción perdida.</p>
+
+    <h2>Antecedentes</h2>
+    <p>Hex está construido por Anomaly, la empresa detrás de OpenCode. Empezó como una app Swift de Kit Langton en enero de 2025, y fue reescrita en Rust, con la versión 3.0.0 lanzada el 31 de octubre de 2026. Funciona en macOS, Windows y Linux. Mantienes presionada una tecla — Option en un Mac — hablas, la sueltas, y el texto aparece donde esté tu cursor. Los modelos de transcripción incluyen NVIDIA Parakeet y OpenAI Whisper, y puedes cambiar entre ellos.</p>
+
+    <h2>Y Muse, ya que estoy aquí</h2>
+    <p>También quería revisar el límite de uso de Muse, ya que es la otra cosa que he estado usando todo el día. Estoy en el plan gratuito, y estoy al 23% del límite semanal gratuito, que se reinicia el 8 dic. a la 1:18 p. m. EST. Los planes de pago están en la <a href="https://muse.ai/subscriptions">página de suscripciones</a>.</p>
+
+    </div>
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

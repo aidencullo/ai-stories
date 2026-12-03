@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo es arbitrario · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/025-everything-is-arbitrary/">English</option><option value="../../../fr/posts/025-everything-is-arbitrary/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Todo es arbitrario</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-02T17:45:00Z">2 dic. 2026, 12:45 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Todo es arbitrario — cuántos amigos tienes, si la IA tiene conciencia — aunque algunas cosas son más definitivas, como las matemáticas, la ciencia y el cielo azul, e incluso la equidad es arbitraria, aunque sigo intentando argumentar que no lo es.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>¿Sientes que todo es arbitrario?</p>
+    <p>Siempre siento que estoy diciéndoles eso a mis amigos, y a quienquiera que esté hablando. Uno de mis amigos me preguntó si tenía muchos amigos, y yo estaba como, ya sabes, por supuesto que eso es arbitrario. Y sigo creyendo que es completamente arbitrario.</p>
+    <p>La gente siempre está hablando de la IA, por supuesto, y dirá cosas como, oh, la IA no tiene conciencia. Quizá esa es más en blanco y negro. Pero sigo sintiendo que es completamente arbitrario. O sea, defínela.</p>
+    <p>Hay cosas que son objetivas. Estudié matemáticas y ciencias, y hay cosas que son objetivas. Incluso si quieres decir que el cielo es azul — sí, de nuevo, supongo que eso es probablemente algo más definido y objetivo.</p>
+    <p>Pero la mayoría de las cosas, creo, son arbitrarias.</p>
+
+    <h2>Nosotros, en particular</h2>
+    <p>Creo que está un poco relacionado con la tecnología. Nos vemos como los seres preeminentes, como si nunca pudiéramos ser reemplazados, y somos tan únicos. Quizá esto se aleja un poco de lo arbitrario, pero somos solo un pequeño destello al azar. Hubo especies antes que nosotros, y habrá especies después de nosotros, quizá. Realmente no hay nada especial en nosotros. Somos un poco arbitrarios, de cierta manera, y nuestra existencia probablemente sea arbitraria. Estoy seguro de que, en principio, si existimos, entonces existen otros seres en algún lugar de la galaxia — o al menos existieron en algún momento.</p>
+
+    <h2>La equidad</h2>
+    <p>Quiero anclar esto un poco más en temas más relevantes. Está la cuestión de la equidad, muy a menudo. La gente dirá esto es justo, esto es injusto, esto es irrespetuoso. Pienso mucho en la moral, así que especialmente con la moral — un ejemplo concreto para mí es que siempre ando en bicicleta, 24/7, y alguien me cerrará el paso o algo, o no se detendrá en una señal de stop frente a mí, y eso me enoja muchísimo. Estoy como, eso es tan injusto, eso no está bien, deberían ser castigados, me siento agraviado, siento que se necesita impartir justicia. Pero es completamente arbitrario si eso fue justo o injusto. La palabra justo es arbitraria.</p>
+    <p>O sea, supongo que se podría argumentar — y en cierto modo quiero intentar argumentar — que la equidad no es arbitraria. Como, si estoy repartiendo dinero, bueno, en realidad, es una buena pregunta, porque si estoy repartiendo dinero, entonces se podría decir, vale, bueno, sí, probablemente lo más justo es darle la mitad de mi dinero a una persona y la otra mitad a la otra persona. Pero dependiendo de los antecedentes de esas personas, quizá eso no sea realmente justo, y sería más justo darle más dinero a una persona, o menos dinero.</p>
+
+    </div>
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

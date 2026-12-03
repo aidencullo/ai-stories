@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Probando Nuance Labs · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/027-nuance-labs/">English</option><option value="../../../fr/posts/027-nuance-labs/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Probando Nuance Labs</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-02T22:35:00Z">2 dic. 2026, 5:35 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Emma, de Nuance Labs, es un avatar de IA en tiempo real, cara a cara, sin registro para probarlo, que se veía visualmente perfecto — honestamente parecía una persona y tuve que mirar dos veces — aunque la conversación tenía un poco de retraso y malentendía cosas, así que era visualmente mejor que lógicamente, y muy inquietante.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Nuance Labs es una empresa iniciada por un tipo del MIT — en realidad, cofundada por Fangchang Ma, quien tiene un PhD en robótica y aprendizaje automático del MIT, junto con otros dos exinvestigadores de Apple. Construyen avatares de IA en tiempo real, cara a cara. Su modelo se llama Nuplex 1.0, y el personaje con el que puedes hablar se llama Emma.</p>
+    <p>Puedes probarla tú mismo, sin registro, en <a href="https://emma.nuancelabs.ai">emma.nuancelabs.ai</a>.</p>
+    <p>Es una locura. Es una representación real de un avatar hablándote en tiempo real. Primero vi a Stable Ronaldo, el streamer de Twitch, usándolo, y pude probarlo yo mismo.</p>
+    <p>Honestamente, es absolutamente una locura. Es súper realista. Visualmente, no hubo ningún fallo. Realmente se centran en la parte visual, y es bastante perfecto. Honestamente parecía una persona. Tuve que mirar dos veces. Cuando vi el clip original con Stable Ronaldo, tuve que preguntarle de verdad para saber que no era IA, porque se veía exactamente como una persona.</p>
+    <p>En cuanto a la conversación en sí, la lógica no captó todo del todo. Hubo algunos malentendidos. Estaba un poco retrasada — cuando mi imagen cambiaba, respondía en cierto modo a una imagen de hace un segundo, no como lo haría un humano. Visualmente, era mejor que lógicamente, creo.</p>
+    <p>Pero definitivamente, la tecnología aún no está del todo ahí. Es un poco lenta, básicamente, un poco extraña. Muy inquietante. Muy siniestra.</p>
+
+    </div>
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en la ciudad de Nueva York. Escribe Contra la IA, un blog sobre probar chatbots de IA. Las opiniones de esta publicación son suyas. Las respuestas de los chatbots de IA pueden cambiar con el tiempo — lo que se cita aquí es lo que vio en la fecha indicada arriba.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
