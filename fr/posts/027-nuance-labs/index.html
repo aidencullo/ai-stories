@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essayer Nuance Labs · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/027-nuance-labs/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/027-nuance-labs/">Español</option></select></label></p>
+
+    <h1>Essayer Nuance Labs</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-02T22:35:00Z">2 déc. 2026, 17 h 35 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l&#x27;article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Emma, de Nuance Labs, est un avatar IA en temps réel, en face à face, qu'on peut essayer sans inscription, qui avait l'air visuellement parfait — ça ressemblait vraiment à une personne et j'ai dû regarder deux fois — même si la conversation avait un peu de retard et comprenait mal certaines choses, donc c'était visuellement meilleur que logiquement, et très troublant.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Nuance Labs est une entreprise lancée par un gars du MIT — en fait, co-fondée par Fangchang Ma, qui a un PhD en robotique et en apprentissage automatique du MIT, avec deux autres anciens chercheurs d'Apple. Ils construisent des avatars IA en temps réel, en face à face. Leur modèle s'appelle Nuplex 1.0, et le personnage à qui on peut parler s'appelle Emma.</p>
+    <p>Vous pouvez l'essayer vous-même, sans inscription, sur <a href="https://emma.nuancelabs.ai">emma.nuancelabs.ai</a>.</p>
+    <p>C'est fou. C'est une représentation réelle d'un avatar qui vous parle en temps réel. J'ai d'abord vu Stable Ronaldo, le streamer Twitch, l'utiliser, et j'ai pu l'essayer moi-même.</p>
+    <p>Honnêtement, c'est absolument dingue. C'est super réaliste. Visuellement, il n'y avait aucun accroc. Ils se concentrent vraiment sur la partie visuelle, et c'est assez parfait. Ça ressemblait vraiment à une personne. J'ai dû regarder deux fois. Quand j'ai regardé le clip original avec Stable Ronaldo, j'ai dû vraiment lui demander pour savoir que ce n'était pas une IA, parce que ça ressemblait exactement à une personne.</p>
+    <p>En ce qui concerne la conversation elle-même, la logique n'a pas tout à fait tout compris. Il y a eu des malentendus. C'était un peu en retard — quand mon image changeait, ça répondait en quelque sorte à une image d'il y a une seconde, pas comme un humain le ferait. Visuellement, c'était mieux que logiquement, je pense.</p>
+    <p>Mais clairement, la technologie n'y est pas tout à fait. C'est un peu lent, en gros, un peu étrange. Très troublant. Très sinistre.</p>
+
+    </div>
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York. Il écrit Contre l'IA, un blog sur le test des chatbots IA. Les opinions exprimées dans cet article sont les siennes. Les réponses des chatbots IA peuvent changer avec le temps — ce qui est cité ici est ce qu'il a vu à la date indiquée ci-dessus.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
