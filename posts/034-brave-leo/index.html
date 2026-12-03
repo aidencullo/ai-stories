@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trying Brave&#39;s Leo · AI Stories</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+
+    <h1>Trying Brave&#39;s Leo</h1>
+    <p>By Aiden Cullo</p>
+    <p><time datetime="2026-12-03T20:49:00Z">Dec 3, 2026, 3:49 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Brave&#39;s Leo AI is supposed to answer questions about your browser, but it could not see the emails on my screen or tell me what tabs are open.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>What was I using? I use the Brave browser, and it has this helper — Leo AI, I guess, developed by Brave. You can ask it questions about your browser.</p>
+
+    <p>I do see a use case. There have definitely been a few times where I have taken a picture and posted it into Claude, so there is definitely a use case here.</p>
+
+    <p>I asked it: what are the most important emails on my screen? It said, I can&#39;t see the emails on your screen, could you share subject lines, my email open to your screen, or what? What page is open? It seems to be pretty limited in what it can do.</p>
+
+    <p>Let&#39;s see. I could go, either open them — what is open? I can&#39;t tell what&#39;s going on. That&#39;s a little buggy.</p>
+
+    <details>
+    <summary>Brave Leo — what can it actually see?</summary>
+    <p>Leo is the AI assistant built into the Brave browser, made by Brave. It can summarise a webpage, a PDF, a Google Doc or a Google Sheet, answer questions about the page you have open, translate, draft text, and help with code. The free version needs no account, and Brave says it does not retain or share chats or use them for training. But it reads — it does not act on pages for you. That lines up with what I saw: it could not see the emails on my screen, it asked me to share the subject lines.</p>
+    </details>
+
+    </div>
+    <p><a href="../033-voice-ai/">&#8592; Previous post</a> | <a href="../035-gemini-chrome/">Next post &#8594;</a></p>
+
+    <hr />
+    <p>Aiden Cullo is a software engineer in New York City who writes Against AI. The views here are his own.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
