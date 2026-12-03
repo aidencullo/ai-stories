@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hex, Again · AI Stories</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+
+    <h1>Hex, Again</h1>
+    <p>By Aiden Cullo</p>
+    <p><time datetime="2026-12-03T20:24:00Z">Dec 3, 2026, 3:24 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Hex is still flawless after almost a week of heavy dictation, and it is free forever because it is made by Anomaly, the private company behind OpenCode, which has no published valuation and charges nothing for Hex at all.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>I already wrote about Hex once, but I wanted to write another one, because my experience with it has been absolutely incredible. Literally, it does not make a single error. Super smooth. I mean, I have only been using it for less than a week, but pretty good. I mean, there just has not been a single error, and I am using voice to text a lot.</p>
+
+    <h2>The company, briefly</h2>
+
+    <p>Hex is made by Anomaly, the company behind OpenCode. Anomaly was started by Jay V and Frank Wang, who met in their first week at the University of Waterloo. They built Serverless Stack (SST) first, took it through Y Combinator in 2021, and then built OpenCode, which launched in June 2025 and has become one of the biggest open-source coding agents out there. Hex itself started as a small Swift app by Kit Langton in January 2025, and the team used it internally for about ten months before rewriting it in Rust and releasing version 3.0 on October 31, 2026.</p>
+
+    <p>Anomaly is a private company, not a public one, and there is no published valuation for it. Its funding round is undisclosed. What is known is that OpenCode, its main product, makes money through OpenCode Zen, its hosted model service — reportedly around $18 million in annualised revenue by mid-2026 — so Hex, which is free, is essentially a gift to the ecosystem.</p>
+
+    <p>One thing to be careful about: there is a completely different company also called Hex, an analytics workspace based in San Francisco, which raised $100 million in October 2026 at a $1.2 billion valuation. That is not this Hex. Same name, different company.</p>
+
+    <h2>Price</h2>
+
+    <p>Hex costs nothing. It is free, open source under the MIT licence, with no subscription, no account, and no usage limit. That is the whole price list.</p>
+
+    </div>
+    <p><a href="../031-post-quantum-encryption/">&#8592; Previous post</a></p>
+
+    <hr />
+    <p>Aiden Cullo is a software engineer in New York City. He writes Against AI, a blog about testing AI chatbots. The views in this post are his own. AI chatbots&#39; answers can change over time — what is quoted here is what he saw on the date above.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
