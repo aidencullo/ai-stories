@@ -1,1 +1,15 @@
-/* no styling */
+/* Light typography: size hierarchy only. */
+
+/* Title: clearly largest. */
+h1 { font-size: 2.25em; }
+
+/* Subheader on the homepage, byline on post pages: slightly smaller than body text. */
+h1 + p { font-size: 0.95em; }
+
+/* Date line under the byline on post pages. */
+time { font-size: 0.95em; }
+
+/* Footer bio: the paragraph just before the copyright line on post pages.
+   Post pages carry a <time> element; the homepages and about page do not,
+   so this rule leaves them alone. */
+body:has(time) > p:nth-last-of-type(2) { font-style: italic; font-size: 0.85em; }
