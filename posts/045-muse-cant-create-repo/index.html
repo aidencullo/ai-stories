@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muse Can&#39;t Create a GitHub Repo · AI Stories</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+
+    <h1>Muse Can&#39;t Create a GitHub Repo</h1>
+    <p>By Aiden Cullo</p>
+    <p><time datetime="2026-12-09T17:54:00Z">Dec 9, 2026, 12:54 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>It turns out Muse can&#39;t create a GitHub repo through the connector — GitHub only lets a signed-in user do that, not an app — and the repos I did get came from Muse driving my signed-in browser instead.</p>
+    </div>
+    <div id="full" style="display: none;">
+    <p>I&#39;m using Muse like a ton, a ton, a ton. And I&#39;ll literally just try to do some random project, some coding project, and it&#39;s like, create this — and I was like, put it on GitHub.</p>
+    <p>And now it&#39;s coming to my attention that through the connector it can&#39;t create a GitHub repo. Muse, can you please please background check that? I have just a little bit of information about it — if that can be done, if it hasn&#39;t been done, if it&#39;s coming in the future.</p>
+    <p>It&#39;s saying that I can&#39;t create a repo through the connector, and I have no idea why that would be the case. I guess it&#39;s just a security measure. I find it kind of crazy.</p>
+    <p>And I don&#39;t even understand how I&#39;m creating GitHub repos, because I have still been able to create them somehow through Muse — but it&#39;s like, because it was able to manipulate the browser and I gave it my credentials or something. I honestly don&#39;t remember at all. I think it has my credentials, or it has some like OAuth key. I&#39;m not really sure.</p>
+    <details>
+    <summary>The background check</summary>
+    <p>Here&#39;s what I found. Muse&#39;s GitHub connection is a GitHub App — an integration, not me signed in directly. The endpoint for creating a repo for yourself, <code>POST /user/repos</code>, only accepts a user OAuth token or a classic personal access token with repo scope. An App installation token gets a 403: &#8220;Resource not accessible by integration.&#8221; GitHub&#39;s own community answer confirms that endpoint just doesn&#39;t work with GitHub Apps — see <a href="https://github.com/orgs/community/discussions/38215">the discussion</a>. It&#39;s not a bug or an outage, it&#39;s by design: authentication is not authorization. There&#39;s no announcement that it&#39;s changing. GitHub Apps <em>can</em> create repos under an organization where the app is installed — just not under a personal account.</p>
+    <p>So how did the repos get created? The browser route. Muse drives my signed-in Chrome, where I&#39;m logged in as aidencullo, so GitHub sees <em>me</em>, not the integration. That&#39;s how Drop and the dummy repos were made. Pushing files into repos that already exist works fine through the connector, because the App is installed on those repos.</p>
+    <p>And on the credentials question: I didn&#39;t hand Muse a password. The browser uses my existing signed-in Chrome session, and the connector uses a GitHub App installation (OAuth) — not my password.</p>
+    </details>
+    </div>
+    <p><a href="../044-yudkowsky-singularity/">&#8592; Previous post</a></p>
+
+    <hr />
+    <p>Aiden Cullo is a software engineer in New York City who writes Against AI. The views here are his own.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
