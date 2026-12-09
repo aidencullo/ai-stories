@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Should They Release Every Model? · AI Stories</title>
+    <link rel="stylesheet" href="../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Show TL;DR only';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Show full post';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+
+    <h1>Should They Release Every Model?</h1>
+    <p>By Aiden Cullo</p>
+    <p><time datetime="2026-12-09T19:01:00Z">Dec 9, 2026, 2:01 p.m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Show full post</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Anthropic wants a 60-to-90-day wait before a new model can train its successor, Dwarkesh Patel says spend that wait in public, and I don&#39;t know the right answer — but not releasing models concentrates power, and releasing every model can&#39;t be right either.</p>
+    </div>
+    <div id="full" style="display: none;">
+    <p>Everyone seems to be taking to blogs to post about the progress of it. I&#39;ve seen a bunch of videos about Dwarkesh&#39;s stuff — Dwarkesh Patel. I didn&#39;t want to say Patel and it not be Patel, but actually, matter of fact, let me just watch one of his videos again.</p>
+    <p>Anthropic is saying they&#39;re going to wait 60, 90 days after creating a model to use that model to train a new model. I feel like we&#39;re just in some crazy times here.</p>
+    <p>I mean, I think the best approach is — I know a lot of people will disagree, but I definitely feel like, at least in the past — just think about a dangerous technology. We&#39;re not just sending the blueprints for how to make a nuclear weapon to everyone, making it readily available online. So that supports the argument that we should just release all the models, that they shouldn&#39;t be keeping them internally. I mean, I assume the US government is going to be able to access information on those models regardless. But yeah, it&#39;s pretty hard to know. I do feel like not releasing models is definitely concentrating power. And here&#39;s the thing too: if I was China, if I was Chinese or something, and I didn&#39;t necessarily believe that the US and US companies were benevolent, it definitely makes it easier to vilify them.</p>
+    <p>At the same time, I understand where Dario is coming from, that you feel like something is super dangerous and you don&#39;t want to release it. And besides, people are complaining that they are releasing models that are untested and whatnot. So it&#39;s kind of like pick your poison. I just feel like they should find some way to — yeah, I mean, this is just so unprecedented, it&#39;s absolutely insane. I&#39;m not really sure what they should do.</p>
+    <p>And I even think at this point, if Anthropic pledged to stop developing these models, I don&#39;t know — it just feels like even if they stopped at this point, there&#39;s so much knowledge out there, and people just have the means to build their own models and make them stronger and stronger. I mean, I hate to say that, because I don&#39;t want to resign to just accepting the outcome, and I don&#39;t think we should. I think it feels inevitable. Maybe it&#39;s not necessarily, but yeah, it very much feels inevitable.</p>
+    <p>I just think these companies should be developing models, or working to make their models really, really safe. That should just be the entire mission of the company. But again, to the question of whether or not they should release every single model they create — I mean, surely not, because you have models that could pose a danger to the public. So there&#39;s just no way they could release every model.</p>
+    <details>
+    <summary>What Anthropic and OpenAI are actually doing</summary>
+    <p>Yes, Patel is his last name — Dwarkesh Patel. On Dec 2, 2026 he published <a href="https://www.youtube.com/watch?v=f-D4266zN_U">an essay and video, &#8220;Anthropic and OpenAI should release their secret internal models.&#8221;</a> His proposal: a lab should not use a model for recursive self-improvement — using one model to build its successor — until that model has been publicly deployed for at least 90 days. If a model is too dangerous for the public, he argues, it&#39;s too dangerous to trust with building its successor. He&#39;s not asking labs to dump every experimental model with no safeguards: he accepts misuse filters, safety tuning, and even blocking a model from doing frontier AI research for users.</p>
+    <p>He&#39;s responding to Anthropic CEO Dario Amodei&#39;s essay &#8220;We Must Pace the Frontier, Part 2&#8221; (Nov 30, 2026), which proposes a 60-to-90-day waiting period, set by law, before a newly trained frontier model can be used to improve future models. Anthropic itself is trying a shorter, 14-day version of the wait as an experiment, and it delayed pre-training its next model by at least six weeks, from November to January 2027, to work on safety and security. Amodei also proposed four more principles for frontier AI law: mandatory risk assessments, independent testing and auditing, embedded evaluators with employee-like access inside labs, and blocking models that cross capability thresholds without matching safety requirements. OpenAI has also called for shared limits on advanced AI development. More on Amodei&#39;s proposal: <a href="https://aiincontext.com/articles/anthropics-ceo-calls-for-a-6090-day-ai-speed-limit">AI In Context</a> and <a href="https://thefrontier.fm/article/2026/12/05/dwarkesh-patel-wants-public-testing-before">The Frontier</a>.</p>
+    <p>The pushback, for balance: some safety researchers say even 60 to 90 days is too short to prevent the risks of recursive self-improvement, and critics of Patel&#39;s idea say public access could help competitors, including Chinese firms, copy leading models, and expose users to misuse.</p>
+    </details>
+    </div>
+    <p><a href="../045-muse-cant-create-repo/">&#8592; Previous post</a></p>
+
+    <hr />
+    <p>Aiden Cullo is a software engineer in New York City who writes Against AI. The views here are his own.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
