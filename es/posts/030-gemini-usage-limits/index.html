@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Límites de uso de Gemini · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/030-gemini-usage-limits/">English</option><option value="../../../fr/posts/030-gemini-usage-limits/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Límites de uso de Gemini</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-03T16:46:00Z">3 dic. 2026, 11:46 a. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Gemini ya no tiene un límite diario de prompts — desde mayo de 2026 sus límites se basan en el cómputo, se renuevan cada 5 horas hasta un tope semanal, con Plus a 2x, Pro a 4x y Ultra a 5x o 20x el límite de Pro.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Probé Gemini el otro día y llegué a un límite gratuito después de unos cinco minutos. Así que busqué cómo funcionan realmente los límites. La versión corta: ya no hay límite diario, y Google no publica un número fijo de prompts.</p>
+
+    <h2>Cómo funciona ahora</h2>
+
+    <p>Desde el 17 de mayo de 2026, los límites de Gemini se basan en el cómputo, no en los prompts. Tu asignación se renueva cada 5 horas, hasta llegar a un límite semanal, y luego esperas a la renovación semanal. La rapidez con la que la agotas depende de lo complejos que sean tus prompts, qué modelo uses, qué funciones uses y lo largas que sean tus conversaciones. Las funciones más pesadas, como Deep Research y la generación de video, la agotan más rápido. Google no publica el tamaño de ninguno de los dos límites, ni en prompts ni en tokens — solo cómo se comparan los planes entre sí.</p>
+
+    <h2>Límites por plan</h2>
+
+    <p>Gratis (sin plan de Google AI): el límite estándar, con una ventana de contexto de 32.000 tokens. La mayoría de los prompts van a Flash-Lite, y los razonamientos más profundos a veces van a Flash o a Pro.</p>
+
+    <p>Google AI Plus, $4.99 al mes: 2x el límite estándar, ventana de contexto de 128.000 tokens.</p>
+
+    <p>Google AI Pro, $19.99 al mes: 4x el límite estándar, ventana de contexto de 1 millón de tokens.</p>
+
+    <p>Google AI Ultra, $99.99 o $199.99 al mes: 5x o 20x el límite de AI Pro, según el nivel, también con una ventana de contexto de 1 millón de tokens.</p>
+
+    <p>Si llegas al límite como suscriptor, puedes seguir con Flash-Lite hasta que se renueve tu asignación.</p>
+
+    <h2>El sistema anterior</h2>
+
+    <p>Antes de mayo de 2026, los límites eran simples conteos diarios de prompts, y esas siguen siendo las cifras que se ven por todo internet: 5 prompts al día con Gemini 2.5 Pro en gratis, 100 al día en Pro, 500 al día en Ultra. Esas cifras están obsoletas. Google las reemplazó con el sistema de 5 horas y semanal de arriba, y mantuvo aproximadamente las mismas proporciones como multiplicadores.</p>
+
+    <p>Como referencia, los antiguos topes por función eran: Deep Research, 5 informes al mes en gratis, 20 al día en Pro, 200 al día en Ultra; generación de imágenes, 100 al día en gratis, 1.000 al día en Pro y Ultra; video, 3 al día en Pro, 5 al día en Ultra; Deep Think, 10 prompts al día, solo Ultra.</p>
+    </div>
+    <p><a href="../029-muse/">← Entrada anterior</a> | <a href="../031-post-quantum-encryption/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>¿Romperá la IA el cifrado de clave pública? · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/031-post-quantum-encryption/">English</option><option value="../../../fr/posts/031-post-quantum-encryption/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>¿Romperá la IA el cifrado de clave pública?</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-03T16:58:00Z">3 dic. 2026, 11:58 a. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Ocho grandes empresas tecnológicas piden un cambio urgente a la criptografía poscuántica después de que la NSA advirtiera que descubrimientos de IA no revelados amenazan el cifrado actual, y aunque hoy nada está roto, los datos cifrados recolectados podrían descifrarse más adelante.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Intenté darle el artículo a una IA y sondearla un poco sobre los temas. El artículo es <a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption?CMP=share_btn_url">este, de The Guardian</a>: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle publicaron una declaración conjunta instando a todo el mundo a cambiar a la criptografía poscuántica lo antes posible.</p>
+
+    <p>Lo que siento que no termino de entender es si realmente creen que el cifrado de clave pública se romperá o no. Parece que a la gente le preocupa más lo cuántico. Pero personalmente, mi impresión es que, como las matemáticas están quedando muy por encima de nuestras capacidades y comprensión humanas, no descartaría que la IA rompa el cifrado de clave pública. Honestamente, si tuviera que adivinar, siento que probablemente eso ocurrirá en algún momento. Ojalá más tarde que más temprano.</p>
+
+    <h2>La preocupación cuántica</h2>
+
+    <p>A la gente también le preocupa lo cuántico, supongo. La idea es que la computación cuántica puede romper nuestros algoritmos de cifrado — así que si obtienes datos cifrados ahora, puedes romper el cifrado más adelante, una vez que tengas esos datos, y luego, unos años en el futuro, puedes obtener esa información, para siempre, en cierto modo. Parece que la gente quiere proteger las cosas, y también simplemente no quiere que nadie ponga las manos en datos cifrados en primer lugar.</p>
+
+    <p>Un poco de contexto: el cifrado de clave pública — RSA y la criptografía de curva elíptica, lo que autentica los sitios web y cifra los datos en tránsito — se basa en que ciertos problemas matemáticos, como factorizar números grandes, son prácticamente imposibles para las computadoras ordinarias. En 1994, Peter Shor demostró que una computadora cuántica lo suficientemente potente podría resolver esos problemas de manera eficiente. Ninguna computadora cuántica actual está ni cerca de ser lo suficientemente potente para hacerlo. La preocupación es por el futuro, y por lo que se está recolectando ahora: los adversarios ya están cosechando datos cifrados para descifrarlos más adelante, una vez que exista la capacidad. Ese es el problema de «cosechar ahora, descifrar después», y es gran parte de la razón por la que la NSA está impulsando el cambio ahora.</p>
+
+    <p>Vale la pena destacar las propias palabras de la NSA, porque van en ambos sentidos. Dijo que descubrimientos no revelados de laboratorios de IA de frontera — «Frontier SI» — que fueron revelados responsablemente al gobierno de EE. UU. representan «una amenaza significativa para los sistemas criptográficos que protegen la información sensible». Pero en una declaración separada con la oficina de ciberseguridad de la Casa Blanca y CISA, la NSA también dijo que los recientes avances de la IA no presentan «una amenaza inmediata y generalizada» para la criptografía actual. Así que: nada roto hoy, pero hay que moverse rápido.</p>
+
+    <p>También hay un calendario concreto sobre la mesa. El Centro Nacional de Seguridad Cibernética del Reino Unido aconseja a las organizaciones completar las acciones de migración poscuántica de mayor prioridad antes del 1 de enero de 2031. Y los estándares ya existen: el NIST estandarizó los primeros algoritmos poscuánticos en 2024. El CEO de Cloudflare, Matthew Prince, lo expresó así: «No estamos condenados, los investigadores han sido responsables y tenemos tiempo antes de que se publiquen técnicas potenciales, pero esto ya no es un simulacro». También sugirió que los nuevos estándares podrían llamarse más apropiadamente «post-IA» en lugar de poscuánticos.</p>
+
+    <h2>Se siente demasiado rápido</h2>
+
+    <p>Siento que es un caos total, para ser honesto. Es definitivamente algo muy preocupante, y se siente como si fuera demasiado rápido para que podamos seguirle el ritmo. Simplemente parece que no hay manera — no quiero ser fatalista ni nada — pero se siente como si no hubiera manera de protegernos contra estas cosas. Simplemente se mueve demasiado rápido, y ya es demasiado poderoso.</p>
+
+    <p>Siento que la caja de Pandora ya se ha abierto, aunque no haya habido un apocalipsis. Estamos viviendo nuestras vidas normalmente. Pero sigo sintiendo que, mirando hacia atrás, potencialmente miraremos este momento — o incluso un momento de hace unos años, el lanzamiento de ChatGPT — y veremos que ya era como esta nueva especie, que ya estaba entre nosotros.</p>
+    </div>
+    <p><a href="../030-gemini-usage-limits/">← Entrada anterior</a> | <a href="../032-hex-again/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

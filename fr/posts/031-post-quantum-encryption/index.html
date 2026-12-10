@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L'IA va-t-elle casser le chiffrement à clé publique ? · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/031-post-quantum-encryption/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/031-post-quantum-encryption/">Español</option></select></label></p>
+
+    <h1>L'IA va-t-elle casser le chiffrement à clé publique ?</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-03T16:58:00Z">3 déc. 2026, 11 h 58 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Huit grandes entreprises technologiques demandent un passage urgent à la cryptographie post-quantique après que la NSA a averti que des découvertes d'IA non divulguées menacent le chiffrement actuel, et si rien n'est cassé aujourd'hui, les données chiffrées récoltées pourraient être déchiffrées plus tard.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'ai essayé de donner l'article à une IA et de l'interroger un peu sur les thèmes. L'article est <a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption?CMP=share_btn_url">celui-ci, du Guardian</a> : Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle ont publié une déclaration commune exhortant tout le monde à passer à la cryptographie post-quantique dès que possible.</p>
+
+    <p>Ce que je n'arrive pas vraiment à saisir, c'est s'ils pensent vraiment que le chiffrement à clé publique sera cassé ou non. On dirait que les gens s'inquiètent davantage du quantique. Mais personnellement, j'ai l'impression que, puisque les mathématiques dépassent largement nos capacités et notre compréhension humaines, je ne mettrais pas hors de portée de l'IA de casser le chiffrement à clé publique. Honnêtement, si je devais deviner, j'ai l'impression que ça arrivera probablement à un moment donné. Espérons-le plus tard que plus tôt.</p>
+
+    <h2>L'inquiétude quantique</h2>
+
+    <p>Les gens s'inquiètent aussi du quantique, je suppose. L'idée, c'est que l'informatique quantique peut casser nos algorithmes de chiffrement — donc si vous récupérez des données chiffrées maintenant, vous pouvez casser le chiffrement plus tard, une fois que vous avez ces données, et puis quelques années dans le futur vous pouvez obtenir ces informations, pour toujours, en quelque sorte. On dirait que les gens veulent sécuriser les choses, et aussi simplement ne pas vouloir que des gens mettent la main sur des données chiffrées en premier lieu.</p>
+
+    <p>Un peu de contexte : le chiffrement à clé publique — RSA et la cryptographie sur courbes elliptiques, ce qui authentifie les sites web et brouille les données en transit — repose sur le fait que certains problèmes mathématiques, comme la factorisation de grands nombres, sont pratiquement impossibles pour des ordinateurs ordinaires. En 1994, Peter Shor a montré qu'un ordinateur quantique suffisamment puissant pourrait résoudre ces problèmes efficacement. Aucun ordinateur quantique actuel n'est ne serait-ce que proche d'être assez puissant pour le faire. L'inquiétude porte sur l'avenir, et sur ce qui est collecté maintenant : des adversaires récoltent déjà des données chiffrées pour les déchiffrer plus tard, une fois la capacité acquise. C'est le problème « récolter maintenant, déchiffrer plus tard », et c'est une grande partie de la raison pour laquelle la NSA pousse à changer maintenant.</p>
+
+    <p>Les propres mots de la NSA méritent d'être notés, parce qu'ils vont dans les deux sens. Elle a dit que des découvertes non divulguées par des laboratoires d'IA de pointe — « Frontier SI » — divulguées de manière responsable au gouvernement américain, constituent « une menace importante pour les systèmes cryptographiques protégeant les informations sensibles ». Mais dans une déclaration distincte avec le bureau cyber de la Maison Blanche et la CISA, la NSA a aussi dit que les récentes avancées de l'IA ne présentent pas « une menace immédiate et généralisée » pour la cryptographie actuelle. Donc : rien de cassé aujourd'hui, mais il faut agir vite.</p>
+
+    <p>Il y a aussi un calendrier concret sur la table. Le National Cyber Security Centre du Royaume-Uni conseille aux organisations de terminer les actions de migration post-quantique les plus prioritaires d'ici le 1er janvier 2031. Et les normes existent déjà : le NIST a standardisé les premiers algorithmes post-quantiques en 2024. Le PDG de Cloudflare, Matthew Prince, l'a dit ainsi : « Nous ne sommes pas condamnés, les chercheurs ont été responsables et nous avons du temps avant que des techniques potentielles soient publiées, mais ce n'est plus un exercice. » Il a aussi suggéré que les nouvelles normes pourraient plus justement être appelées « post-IA » plutôt que post-quantiques.</p>
+
+    <h2>Ça va trop vite</h2>
+
+    <p>J'ai l'impression que c'est juste le chaos total, pour être honnête. C'est vraiment très inquiétant, et j'ai l'impression que ça va tout simplement beaucoup trop vite pour qu'on puisse suivre. On dirait qu'il n'y a aucun moyen — je ne veux pas être fataliste ou quoi que ce soit — mais j'ai juste l'impression qu'il n'y a aucun moyen de nous protéger contre ces choses. Ça va tout simplement trop vite, et c'est déjà trop puissant.</p>
+
+    <p>J'ai l'impression que la boîte de Pandore est déjà ouverte, même s'il n'y a pas eu d'apocalypse. Nous vivons nos vies normalement. Mais j'ai toujours l'impression que, rétrospectivement, nous regarderons peut-être ce moment — ou même un moment d'il y a quelques années, la sortie de ChatGPT — et verrons que c'était déjà comme cette nouvelle espèce, elle était déjà parmi nous.</p>
+    </div>
+    <p><a href="../030-gemini-usage-limits/">← Article précédent</a> | <a href="../032-hex-again/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

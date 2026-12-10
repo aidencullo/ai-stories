@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Limites d'utilisation de Gemini · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/030-gemini-usage-limits/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/030-gemini-usage-limits/">Español</option></select></label></p>
+
+    <h1>Limites d'utilisation de Gemini</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-03T16:46:00Z">3 déc. 2026, 11 h 46 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Gemini n'a plus de limite quotidienne de requêtes — depuis mai 2026, ses limites sont basées sur la puissance de calcul, se renouvelant toutes les 5 heures jusqu'à un plafond hebdomadaire, avec Plus à 2x, Pro à 4x et Ultra à 5x ou 20x la limite Pro.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'ai essayé Gemini l'autre jour et j'ai atteint une limite gratuite au bout d'environ cinq minutes. J'ai donc cherché comment fonctionnent vraiment les limites. En résumé : il n'y a plus de limite quotidienne, et Google ne publie pas un nombre fixe de requêtes.</p>
+
+    <h2>Comment ça marche maintenant</h2>
+
+    <p>Depuis le 17 mai 2026, les limites de Gemini sont basées sur la puissance de calcul, pas sur le nombre de requêtes. Votre allocation se renouvelle toutes les 5 heures, jusqu'à atteindre une limite hebdomadaire, puis il faut attendre le renouvellement hebdomadaire. La vitesse à laquelle vous l'épuisez dépend de la complexité de vos requêtes, du modèle utilisé, des fonctionnalités employées et de la longueur de vos conversations. Les fonctionnalités gourmandes comme Deep Research et la génération vidéo la consomment plus vite. Google ne publie la taille d'aucune des deux limites, ni en requêtes ni en tokens — seulement la comparaison entre les forfaits.</p>
+
+    <h2>Les limites par forfait</h2>
+
+    <p>Gratuit (sans forfait Google AI) : la limite standard, avec une fenêtre de contexte de 32 000 tokens. La plupart des requêtes vont vers Flash-Lite, les raisonnements plus poussés allant parfois vers Flash ou Pro.</p>
+
+    <p>Google AI Plus, 4,99 $ par mois : 2x la limite standard, fenêtre de contexte de 128 000 tokens.</p>
+
+    <p>Google AI Pro, 19,99 $ par mois : 4x la limite standard, fenêtre de contexte d'un million de tokens.</p>
+
+    <p>Google AI Ultra, 99,99 $ ou 199,99 $ par mois : 5x ou 20x la limite d'AI Pro, selon le niveau, avec aussi une fenêtre de contexte d'un million de tokens.</p>
+
+    <p>Si vous atteignez la limite en tant qu'abonné, vous pouvez continuer avec Flash-Lite jusqu'au renouvellement de votre allocation.</p>
+
+    <h2>L'ancien système</h2>
+
+    <p>Avant mai 2026, les limites étaient de simples nombres quotidiens de requêtes, et ce sont toujours les chiffres que l'on voit partout sur internet : 5 requêtes par jour avec Gemini 2.5 Pro en gratuit, 100 par jour en Pro, 500 par jour en Ultra. Ces chiffres sont obsolètes. Google les a remplacés par le système de renouvellement toutes les 5 heures et hebdomadaire ci-dessus, en gardant à peu près les mêmes ratios sous forme de multiplicateurs.</p>
+
+    <p>Pour référence, les anciens plafonds par fonctionnalité étaient : Deep Research, 5 rapports par mois en gratuit, 20 par jour en Pro, 200 par jour en Ultra ; génération d'images, 100 par jour en gratuit, 1 000 par jour en Pro et Ultra ; vidéo, 3 par jour en Pro, 5 par jour en Ultra ; Deep Think, 10 requêtes par jour, Ultra uniquement.</p>
+    </div>
+    <p><a href="../029-muse/">← Article précédent</a> | <a href="../031-post-quantum-encryption/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
