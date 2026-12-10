@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ninguno de ellos puede leer mi panel de Git · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/036-git-dashboard/">English</option><option value="../../../fr/posts/036-git-dashboard/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Ninguno de ellos puede leer mi panel de Git</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-03T21:13:00Z">3 dic. 2026, 4:13 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Les pedí a un montón de chatbots que visitaran mi panel de Git y tomaran el número de commits, y todos y cada uno fallaron.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Esto va a ser muy rápido. Probé varios chatbots, e intenté que simplemente visitaran un sitio y tomaran información de él. Y todos no pueden. Y no entiendo por qué.</p>
+
+    <p>El sitio es <a href="https://git.aidencullo.com">git.aidencullo.com</a>, mi panel de commits de GitHub. Todo lo que quería era el número de commits.</p>
+
+    <p>Meta AI: lo intenté de nuevo esta vez — el sitio no es accesible para mí.</p>
+
+    <p>ChatGPT: intenté acceder, no. Lo revisé, pero el sitio web es visible en la web, busca — el contenido de la página está expuesto al lector del navegador. No sé qué significa eso.</p>
+
+    <p>Claude: puedo obtener páginas, pero no puedo ejecutar un navegador completo en este sitio. No devuelve ningún contenido de mi obtención más allá de su título, así que no puedo ver el número de commits.</p>
+
+    <p>Mistral: no pude obtener el número de commits, pero esto es lo que pasó. La página principal carga, pero solo devuelve una línea de broma — «sigue nadando» a través del historial de GitHub, sin datos. ¿Qué? Se está confundiendo por el título del sitio web. Resulta que es git.aidencullo.com, pero aun así.</p>
+
+    <p>Sí, más o menos todos — Mistral, Claude — no funcionaron.</p>
+
+    <p>Por lo que vale, la razón probablemente es que el panel es una app del lado del cliente: la página en sí es mayormente un cascarón vacío, y los datos de los commits solo se cargan después, en el navegador, desde GitHub. Un chatbot que solo obtiene la página nunca ejecuta esa parte, así que todo lo que ve es el título — y la pantalla de carga del estanque de kois, de donde viene la línea de Mistral de «sigue nadando».</p>
+    </div>
+    <p><a href="../035-gemini-chrome/">← Entrada anterior</a> | <a href="../037-consensus/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

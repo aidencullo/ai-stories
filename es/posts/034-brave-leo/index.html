@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Probando Leo de Brave · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/034-brave-leo/">English</option><option value="../../../fr/posts/034-brave-leo/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Probando Leo de Brave</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-03T20:49:00Z">3 dic. 2026, 3:49 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Se supone que Leo, la IA de Brave, responde preguntas sobre tu navegador, pero no podía ver los correos en mi pantalla ni decirme qué pestañas están abiertas.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>¿Qué estaba usando? Uso el navegador Brave, y tiene este asistente — Leo AI, supongo, desarrollado por Brave. Puedes hacerle preguntas sobre tu navegador.</p>
+
+    <p>Sí veo un caso de uso. Definitivamente ha habido algunas veces en las que tomé una foto y la publiqué en Claude, así que definitivamente hay un caso de uso aquí.</p>
+
+    <p>Le pregunté: ¿cuáles son los correos más importantes en mi pantalla? Dijo: no puedo ver los correos en tu pantalla, ¿podrías compartir las líneas de asunto, tu correo abierto en tu pantalla, o qué? ¿Qué página está abierta? Parece bastante limitado en lo que puede hacer.</p>
+
+    <p>A ver. Podría ir, o bien abrirlos — ¿qué está abierto? No puedo decir qué está pasando. Eso es un poco inestable.</p>
+
+    <details>
+    <summary>Brave Leo — ¿qué puede ver realmente?</summary>
+    <p>Leo es el asistente de IA integrado en el navegador Brave, hecho por Brave. Puede resumir una página web, un PDF, un Google Doc o un Google Sheet, responder preguntas sobre la página que tienes abierta, traducir, redactar texto y ayudar con código. La versión gratuita no necesita cuenta, y Brave dice que no retiene ni comparte los chats ni los usa para entrenar. Pero lee — no actúa en las páginas por ti. Eso coincide con lo que vi: no podía ver los correos en mi pantalla, me pidió que compartiera las líneas de asunto.</p>
+    </details>
+    </div>
+    <p><a href="../033-voice-ai/">← Entrada anterior</a> | <a href="../035-gemini-chrome/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
