@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essayer Instinct AI · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/040-instinct-ai/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/040-instinct-ai/">Español</option></select></label></p>
+
+    <h1>Essayer Instinct AI</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-04T21:12:00Z">4 déc. 2026, 16 h 12 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Un ami m'a parlé d'Instinct AI, un assistant personnel à qui on envoie simplement des messages, et j'ai essayé de le configurer — je ne l'ai pas encore fait fonctionner correctement.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'ai essayé de configurer quelque chose qui s'appelle Instinct AI. Un ami m'en a parlé. Je pense que c'est comme un assistant personnel, un peu comme Muse. Je montrerai ce qu'il est capable de faire, mais ouais, mon ami m'en a parlé. J'ai essayé d'essayer de le configurer. Je ne l'ai pas configuré correctement, mais genre, vous savez, j'avais l'impression que c'était —</p>
+
+    <p>C'est là où ça en est pour l'instant. Plus une fois que je serai vraiment entré.</p>
+
+    <p>Mise à jour : ouais, je veux dire, je l'ai configuré, mais apparemment je dois être sur une sorte de liste d'attente. Donc ça craint un peu, et c'est vraiment énervant.</p>
+
+    <details>
+    <summary>Instinct AI — le contexte</summary>
+    <p><strong>Qu'est-ce que c'est :</strong> Instinct est un agent IA personnel à qui vous envoyez des messages ou que vous appelez — iMessage, WhatsApp ou un appel vocal. Il n'y a pas d'application propre à apprendre ; le chat est toute l'interface. Il tourne sur son propre ordinateur dans le cloud, se connecte à votre Gmail, Agenda, Drive et le reste de Google Workspace, et fait des courses pour vous : réserver des voyages et des restaurants, commander des courses, annuler des abonnements, s'enregistrer pour des vols, appeler des entreprises. Il paie avec des cartes Stripe Link à usage unique, et les identifiants vont dans un coffre-fort.</p>
+    <p><strong>Entreprise :</strong> construit par Spear Street Technology, fondée par Noah Shinn, auparavant chercheur scientifique à la startup d'IA de service client Sierra. Il a été lancé en bêta sur invitation uniquement le 26 août 2026, et il est toujours sur invitation uniquement — les utilisateurs existants obtiennent un nombre limité d'invitations.</p>
+    <p><strong>Quelle taille :</strong> il a atteint une valorisation de 2,5 milliards de dollars en août 2026 et une valorisation de 10 milliards de dollars à la fin septembre 2026, selon Built In.</p>
+    <p><strong>Le piège :</strong> les conditions désignent Instinct comme votre agent, et les accords qu'il conclut sont contraignants pour vous. L'entraînement sur vos données est activé par défaut, et les données indexées sont conservées après la déconnexion d'un compte, sauf si vous les supprimez. Il n'y a pas de prix public. Détails : <a href="https://www.eesel.ai/blog/instinct-ai">Instinct AI expliqué</a>.</p>
+    </details>
+    </div>
+    <p><a href="../039-grok/">← Article précédent</a> | <a href="../041-muse-browser/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essayer Qwen · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/038-qwen/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/038-qwen/">Español</option></select></label></p>
+
+    <h1>Essayer Qwen</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-04T15:40:00Z">4 déc. 2026, 10 h 40 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Qwen est mon défaut — ma page d'accueil Brave — et je n'ai jamais atteint de limite d'utilisation, mais il est lent, et je vais probablement changer.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'utilise Qwen un peu. Qwen a été comme mon défaut — c'est comme ma page d'accueil, donc chaque fois que j'ouvre un nouvel onglet dans Brave, il est là.</p>
+
+    <p>Je le regarde en ce moment, en fait. Je lui ai demandé il y a environ deux minutes, donne-moi les dix meilleurs chatbots. Ce n'est même pas une question difficile, et ça a pris une éternité. Je ne sais pas si ça prend un peu plus longtemps. Je l'utilise beaucoup, mon utilisation augmente. Je ne suis pas sûr de ce qu'est l'utilisation, en fait. Je ne pense pas avoir rencontré de problèmes d'utilisation, ce qui n'est pas mal, parce que comme je l'ai dit, c'est ma page d'accueil, donc je l'interroge beaucoup. Donc pour l'utilisation, ça vaut vraiment un A plus.</p>
+
+    <p>Mais c'est assez lent, comparativement. Je veux dire, je ne sais pas si c'est lent, mais les autres chatbots sont juste beaucoup plus rapides. Donc ouais, un peu lent. Malheureusement, je ne vais pas l'abandonner, mais je vais probablement changer ma page d'accueil maintenant.</p>
+
+    <details>
+    <summary>Qwen — le contexte</summary>
+    <p><strong>Qu'est-ce que c'est :</strong> Qwen est la famille de modèles d'IA d'Alibaba, avec une application de chat gratuite (Qwen Chat) sur le web, iOS, Android, macOS et Windows. Elle fait du chat, de la recherche web en temps réel, des rapports Deep Research, de la génération et de l'édition d'images, de la génération vidéo, des conversations vocales dans l'application mobile, et la création de pages web à partir d'une simple consigne en langage clair.</p>
+    <p><strong>Modèle le plus récent :</strong> Qwen4-Max, lancé le 16 novembre 2026 — un modèle mixture-of-experts de 2,4 billions de paramètres (71 milliards actifs par token) avec vision native et une fenêtre de contexte d'un million de tokens. Il est uniquement via API, poids fermés, une rupture avec la tradition des poids ouverts de Qwen 2.5 et Qwen3. Un modèle à poids ouverts de la même génération, Qwen4-35B-A3B, a été publié le 4 décembre 2026 sous Apache 2.0.</p>
+    <p><strong>Benchmarks :</strong> Sur l'Intelligence Index d'Artificial Analysis, il obtient 43, 9 points au-dessus du précédent modèle phare et 3 en dessous de Kimi K3.1 Pro ; sur le test indépendant de Vals AI sur 43 modèles, il se classe 14e, derrière 13 modèles américains — voir <a href="https://framesignal.com/stories/alibaba-qwen4-max-new-top-ai-model-outside-test-ranks-11th">cet article sur le lancement et le test externe</a>.</p>
+    <p><strong>Entreprise :</strong> Alibaba, basée à Hangzhou, en Chine, opérant dans le monde entier via Alibaba Cloud et Qwen Cloud. La famille Qwen a été lancée en 2023.</p>
+    <p><strong>Utilisateurs :</strong> Alibaba n'a pas publié de nombre d'utilisateurs pour Qwen Chat que j'aie pu trouver.</p>
+    <p><strong>Limites d'utilisation :</strong> Qwen Chat est gratuit et ne publie aucune limite d'utilisation — l'application affiche un compteur « chats restants aujourd'hui » et une page Utilisation et facturation avec une heure de réinitialisation. Le seul chiffre quotidien publié concerne la vidéo : les utilisateurs connectés obtiennent 40 crédits vidéo par jour. Des forfaits payants (Go, Plus, Pro) existent. Ça correspond à mon expérience : utilisation quotidienne intensive, jamais atteint de limite.</p>
+    </details>
+    </div>
+    <p><a href="../037-consensus/">← Article précédent</a> | <a href="../039-grok/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

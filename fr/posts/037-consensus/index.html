@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essayer Consensus · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/037-consensus/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/037-consensus/">Español</option></select></label></p>
+
+    <h1>Essayer Consensus</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-03T21:58:00Z">3 déc. 2026, 16 h 58 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Consensus, l'outil de recherche médicale par IA, dit plein de choses citées sur ma question — mais il n'arrive jamais vraiment à ce que je devrais faire.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'ai utilisé Consensus. Je suppose que c'est censé être pour — c'est comme un ChatGPT médical, si vous voulez l'appeler comme ça.</p>
+
+    <p>Ça avait l'air cool. Il y a beaucoup — je veux dire, vous savez, il cite ses sources, ce qui je suppose est bien. J'ai l'impression que les gens ne — je veux dire, ouais, je suppose qu'un professionnel de la santé s'en souciera.</p>
+
+    <p>Je lui ai posé une question médicale sur un de mes maux. Voici la recherche : <a href="https://consensus.app/search/chronic-back-disc-pain/6T-Z0IFzTkKXS6YJbACEfg/?utm_source=share&amp;utm_medium=clipboard">ma recherche Consensus</a>.</p>
+
+    <p>Je ne sais pas, c'est utile. Il dit plein de choses, ce qui je pense est génial, mais il a définitivement besoin de plus de conclusion, à mon avis. J'ai l'impression qu'il a juste dit d'aller voir un clinicien, ce qui, au bout du compte, vous fait dire, d'accord, eh bien, merci. Je ne sais pas. On dirait qu'il utilise beaucoup de termes médicaux, ce qui, ouais, a du sens. Je ne sais pas. Dans l'ensemble, c'est correct. Je ne sais pas. J'ai l'impression qu'il ne m'a pas vraiment dit grand-chose.</p>
+
+    <p>Il dit toutes ces choses médicales, donc je suppose que c'est pour un médecin, donc ça a tout son sens. Mais j'ai l'impression qu'il manque une vraie conclusion, et c'est juste un peu comme, d'accord, et genre, qu'est-ce que je fais ?</p>
+
+    <p>Consensus est un moteur de recherche IA sur la recherche évaluée par les pairs — fondé en 2021 par Eric Olson et Christian Salem, plus de 220 millions d'articles, avec un mode médical couvrant des millions d'articles et des dizaines de milliers de directives cliniques. C'est freemium : un niveau gratuit, Pro autour de 12 $ par mois facturé annuellement, et un niveau Deep au-dessus.</p>
+    </div>
+    <p><a href="../036-git-dashboard/">← Article précédent</a> | <a href="../038-qwen/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
