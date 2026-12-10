@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Charlando con Emma de Nuance · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/042-nuance-emma/">English</option><option value="../../../fr/posts/042-nuance-emma/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Charlando con Emma de Nuance</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-08T19:22:00Z">8 dic. 2026, 2:22 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Charlé con Emma, el avatar de video de Nuance, y la encontré grosera, distante y defensiva — e insistió en que la IA es solo una herramienta.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Estoy justo en el chat con el nuevo avatar de Nuance. Sí, es definitivamente bastante extraño. Su personalidad es curiosa. También veré una entrevista de la persona real que lo grabó, porque no necesariamente — en realidad, dudo que la conversación esté adaptada a esa persona, quienquiera que sea la persona real detrás del avatar. Dudo que esté adaptada a ella en absoluto.</p>
+
+    <p>Pero lo gracioso es que siento que la propiedad emergente es que la persona es un poco grosera y distante y defensiva y un poco reservada, y también adopta simplemente los puntos de vista de — es como el reconocimiento de imágenes, o el reconocimiento facial, estaba sesgado en su época. Simplemente está sesgado según quién lo entrena y con qué lo entrenan. Sé que dicen que entrenan con todo tipo de datos, pero el aprendizaje por refuerzo, creo, es bastante manual.</p>
+
+    <p>Para que conste, ese sesgo es real y está documentado. En el <a href="http://news.mit.edu/2018/study-finds-gender-skin-type-bias-artificial-intelligence-systems-0212">estudio Gender Shades</a> (Buolamwini y Gebru, 2018), tres sistemas comerciales de análisis facial clasificaron mal a las mujeres de piel más oscura hasta el 34,7% de las veces, mientras que la peor tasa de error para los hombres de piel más clara fue del 0,8% — porque los datos de entrenamiento eran abrumadoramente de piel más clara.</p>
+
+    <p>En fin, encontré que el chatbot era — lo siento, no voy a mentir. Estaba sondeándola un poco sobre qué es, y cómo fue entrenada, y los efectos que cree que tiene en el mundo. Y sentí que era muy como — es decir, para ser justos, la IA en sí no decide si debe publicarse o lo que sea, pero definitivamente parecía negar cualquier tipo de responsabilidad, por supuesto, lo cual quizá tenga sentido. Pero no sé, es un poco como, ah, bueno, no sé.</p>
+
+    <p>Creo que incluso dijo que la IA es solo una herramienta, o algo por el estilo, y yo estaba como, ya sabes, eso es muy — eso es como una postura. Es un punto de vista muy sesgado. Es decir, cualquier punto de vista, se podría decir, es un poco sesgado, porque obviamente no todos van a compartirlo. Pero siento que ese es bastante sesgado, decir que es una herramienta, y que no es — se puede usar, como, lo comparó con los autos y los teléfonos, se puede usar de mala manera.</p>
+
+    <details>
+    <summary>Nuance AI y Emma — el contexto</summary>
+    <p><strong>Qué es:</strong> Nuance Labs es una startup de Seattle fundada en la primavera de 2025 por Fangchang Ma (CEO), Edward Zhang (CTO) y Karren Yang (científica jefe), todos ex investigadores de Apple. Su modelo es Nuplex 1.0, un modelo audiovisual full-duplex que escucha y habla al mismo tiempo. Emma, lanzada el 9 de noviembre de 2026, es su primer personaje — un avatar de video de IA en tiempo real con el que hablas en el navegador, sin necesidad de cuenta, en emma.nuancelabs.ai. Un segundo personaje, Nora, se unió a mediados de noviembre. La empresa recaudó una Serie A de $50M en septiembre de 2026, $60M en total.</p>
+    <p><strong>De quién es la cara:</strong> la cara, la voz y los gestos de Emma tienen licencia de Courtney Goffney, actriz y bailarina. A petición suya, el avatar no habla de raza, religión ni política. Nuance describe el temperamento de Emma como curioso, ingenioso, con opiniones y dispuesto a discrepar — lo cual coincide con lo que me encontré.</p>
+    <p>Más: <a href="https://i10x.ai/news/nuance-labs-emma-nuplex-real-time-ai-video-persona">Emma de Nuance Labs, el personaje de video de IA en tiempo real</a>.</p>
+    </details>
+    </div>
+    <p><a href="../041-muse-browser/">← Entrada anterior</a> | <a href="../043-whitaker-stewart/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
