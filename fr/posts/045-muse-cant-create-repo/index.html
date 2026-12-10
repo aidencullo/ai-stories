@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muse ne peut pas créer un dépôt GitHub · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/045-muse-cant-create-repo/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/045-muse-cant-create-repo/">Español</option></select></label></p>
+
+    <h1>Muse ne peut pas créer un dépôt GitHub</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-09T17:54:00Z">9 déc. 2026, 12 h 54 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Il s'avère que Muse ne peut pas créer un dépôt GitHub via le connecteur — GitHub ne laisse qu'un utilisateur connecté le faire, pas une application — et les dépôts que j'ai obtenus sont venus de Muse pilotant mon navigateur connecté à la place.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'utilise Muse énormément, énormément, énormément. Et je vais littéralement juste essayer de faire un projet aléatoire, un projet de code, et c'est comme, crée ceci — et je me suis dit, mets-le sur GitHub.</p>
+    <p>Et maintenant, je me rends compte que via le connecteur, il ne peut pas créer un dépôt GitHub. Muse, peux-tu s'il te plaît vérifier ça en arrière-plan ? Je n'ai qu'un petit peu d'informations à ce sujet — si ça peut être fait, si ça n'a pas été fait, si ça va venir dans le futur.</p>
+    <p>Il dit que je ne peux pas créer un dépôt via le connecteur, et je n'ai aucune idée de pourquoi ce serait le cas. Je suppose que c'est juste une mesure de sécurité. Je trouve ça un peu fou.</p>
+    <p>Et je ne comprends même pas comment je crée des dépôts GitHub, parce que j'ai quand même pu les créer d'une manière ou d'une autre via Muse — mais c'est comme, parce qu'il a pu manipuler le navigateur et que je lui ai donné mes identifiants ou quelque chose. Honnêtement, je ne m'en souviens pas du tout. Je pense qu'il a mes identifiants, ou qu'il a une sorte de clé OAuth. Je ne suis pas vraiment sûr.</p>
+    <details>
+    <summary>La vérification en arrière-plan</summary>
+    <p>Voici ce que j'ai trouvé. La connexion GitHub de Muse est une GitHub App — une intégration, pas moi connecté directement. Le point de terminaison pour créer un dépôt pour vous-même, <code>POST /user/repos</code>, n'accepte qu'un token OAuth utilisateur ou un personal access token classique avec le scope repo. Un token d'installation d'App obtient un 403 : « Resource not accessible by integration. » La propre réponse de la communauté GitHub confirme que ce point de terminaison ne fonctionne tout simplement pas avec les GitHub Apps — voir <a href="https://github.com/orgs/community/discussions/38215">la discussion</a>. Ce n'est pas un bug ni une panne, c'est voulu : l'authentification n'est pas l'autorisation. Il n'y a aucune annonce disant que ça va changer. Les GitHub Apps <em>peuvent</em> créer des dépôts sous une organisation où l'app est installée — juste pas sous un compte personnel.</p>
+    <p>Alors comment les dépôts ont-ils été créés ? La voie du navigateur. Muse pilote mon Chrome connecté, où je suis connecté en tant qu'aidencullo, donc GitHub voit <em>moi</em>, pas l'intégration. C'est comme ça que Drop et les dépôts factices ont été créés. Pousser des fichiers dans des dépôts qui existent déjà fonctionne bien via le connecteur, parce que l'App est installée sur ces dépôts.</p>
+    <p>Et sur la question des identifiants : je n'ai pas remis de mot de passe à Muse. Le navigateur utilise ma session Chrome connectée existante, et le connecteur utilise une installation de GitHub App (OAuth) — pas mon mot de passe.</p>
+    </details>
+    </div>
+    <p><a href="../044-yudkowsky-singularity/">← Article précédent</a> | <a href="../046-release-every-model/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

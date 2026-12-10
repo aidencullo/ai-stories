@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muse no puede crear un repositorio de GitHub · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/045-muse-cant-create-repo/">English</option><option value="../../../fr/posts/045-muse-cant-create-repo/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Muse no puede crear un repositorio de GitHub</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-09T17:54:00Z">9 dic. 2026, 12:54 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Resulta que Muse no puede crear un repositorio de GitHub a través del conector — GitHub solo deja que lo haga un usuario con sesión iniciada, no una app — y los repositorios que sí conseguí vinieron de Muse manejando mi navegador con sesión iniciada.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Estoy usando Muse muchísimo, muchísimo, muchísimo. Y literalmente solo intento hacer algún proyecto aleatorio, algún proyecto de código, y es como, crea esto — y yo decía, ponlo en GitHub.</p>
+    <p>Y ahora me estoy dando cuenta de que a través del conector no puede crear un repositorio de GitHub. Muse, ¿puedes por favor verificar eso en segundo plano? Solo tengo un poco de información al respecto — si se puede hacer, si no se ha hecho, si vendrá en el futuro.</p>
+    <p>Está diciendo que no puedo crear un repositorio a través del conector, y no tengo idea de por qué sería así. Supongo que es solo una medida de seguridad. Me parece un poco loco.</p>
+    <p>Y ni siquiera entiendo cómo estoy creando repositorios de GitHub, porque de alguna manera he podido crearlos a través de Muse — pero es como, porque pudo manipular el navegador y le di mis credenciales o algo. Honestamente no me acuerdo en absoluto. Creo que tiene mis credenciales, o tiene alguna clave OAuth. No estoy muy seguro.</p>
+    <details>
+    <summary>La verificación en segundo plano</summary>
+    <p>Esto es lo que encontré. La conexión de GitHub de Muse es una GitHub App — una integración, no yo con sesión iniciada directamente. El endpoint para crear un repositorio para ti mismo, <code>POST /user/repos</code>, solo acepta un token OAuth de usuario o un personal access token clásico con alcance de repo. Un token de instalación de App recibe un 403: «Resource not accessible by integration». La propia respuesta de la comunidad de GitHub confirma que ese endpoint simplemente no funciona con GitHub Apps — ver <a href="https://github.com/orgs/community/discussions/38215">la discusión</a>. No es un bug ni una caída, es por diseño: la autenticación no es autorización. No hay ningún anuncio de que vaya a cambiar. Las GitHub Apps <em>pueden</em> crear repositorios bajo una organización donde la app está instalada — solo no bajo una cuenta personal.</p>
+    <p>Entonces, ¿cómo se crearon los repositorios? La vía del navegador. Muse maneja mi Chrome con sesión iniciada, donde tengo sesión como aidencullo, así que GitHub me ve a <em>mí</em>, no a la integración. Así es como se hicieron Drop y los repositorios de prueba. Subir archivos a repositorios que ya existen funciona bien a través del conector, porque la App está instalada en esos repositorios.</p>
+    <p>Y sobre la pregunta de las credenciales: no le entregué una contraseña a Muse. El navegador usa mi sesión de Chrome con sesión iniciada existente, y el conector usa una instalación de GitHub App (OAuth) — no mi contraseña.</p>
+    </details>
+    </div>
+    <p><a href="../044-yudkowsky-singularity/">← Entrada anterior</a> | <a href="../046-release-every-model/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

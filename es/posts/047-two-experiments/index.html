@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dos experimentos que voy a transmitir en vivo · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/047-two-experiments/">English</option><option value="../../../fr/posts/047-two-experiments/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>Dos experimentos que voy a transmitir en vivo</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-09T21:41:00Z">9 dic. 2026, 4:41 p. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>Voy a probar dos experimentos y transmitirlos en Kick: 30 minutos sin abrir el navegador, y lograr que un agente intente resolver P = NP.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Me gusta esto como experimento. Voy a intentar pasar solo 30 minutos sin abrir el navegador. Solo hablar con Muse y dejar que lo haga todo — si necesito que algo se haga en línea, Muse lo hace. Probablemente lo transmitiré en Kick.</p>
+    <p>También quiero intentar que un agente resuelva P = NP. Probablemente debería entender más sobre lo que esa pregunta significa siquiera, primero, pero quiero intentar que un agente la rompa. Estoy seguro de que no llegaré a ningún lado, pero creo que también transmitiré eso.</p>
+    </div>
+    <p><a href="../046-release-every-model/">← Entrada anterior</a> | <a href="../048-voice-to-text/">Entrada siguiente →</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

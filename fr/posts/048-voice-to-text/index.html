@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La voix vers texte a des failles dans sa cuirasse · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/048-voice-to-text/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/048-voice-to-text/">Español</option></select></label></p>
+
+    <h1>La voix vers texte a des failles dans sa cuirasse</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-10T15:41:00Z">10 déc. 2026, 10 h 41 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>La voix vers texte a transformé « however you want » en « hard begun » — pas très loin, mais définitivement pas parfait, et je ne sais pas si ça pourrait jamais l'être.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>J'utilise énormément la voix vers texte. Je venais de l'utiliser, et je voulais revenir en arrière et regarder l'historique — peut-être que l'application est très bien conçue, et peut-être que ça prend juste du temps. La technologie n'est tout simplement pas encore là. Ça prendra plus de temps. Je ne sais pas.</p>
+    <p>Ce que j'ai essayé de dire, c'était « any name and just make it however you want », et ça a été transcrit comme « any name and just make it hard begun ». Ce qui n'est pas si loin, mais ce n'est définitivement pas parfait. Je ne sais pas si ça pourrait jamais être parfait.</p>
+    <p>Donc ouais, il y a définitivement des failles dans sa cuirasse. Je ne sais pas si la voix vers texte de Google ou Whisper ferait mieux — je devrais probablement utiliser Whisper à nouveau et comparer. Je ne sais pas s'ils sont tous sur la même technologie de base.</p>
+    <details>
+    <summary>Les modèles</summary>
+    <p>C'est Parakeet V3 — le <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3">parakeet-tdt-0.6b-v3</a> de NVIDIA, un modèle de 600 millions de paramètres avec un encodeur FastConformer et un décodeur TDT (Token-and-Duration Transducer), couvrant 25 langues européennes, publié en août 2025 sous licence CC BY 4.0. Sur de l'audio anglais propre, il obtient environ 1,9 % de taux d'erreur de mots.</p>
+    <p>Les concurrents : Whisper Large v3 d'OpenAI (1,55 milliard de paramètres, 99 langues, environ 2 % de taux d'erreur de mots sur le même test propre) et Chirp 3 de Google (construit sur le Universal Speech Model de Google, une API cloud). Parakeet est le plus rapide des trois ; Whisper couvre beaucoup plus de langues.</p>
+    <p>Sont-ils tous sur la même technologie de base ? Pas vraiment. Même grande famille — réseaux de neurones, lignée Transformer/Conformer — mais des architectures différentes et des données d'entraînement différentes. Whisper est un Transformer encodeur-décodeur entraîné sur 680 000 heures d'audio ; Parakeet est un transducteur entraîné sur environ 670 000 heures ; Chirp est construit sur l'USM de Google. Donc passer à Whisper pourrait aider sur certaines choses, mais ce n'est pas une espèce différente de technologie.</p>
+    </details>
+    </div>
+    <p><a href="../047-two-experiments/">← Article précédent</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

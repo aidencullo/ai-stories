@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La voz a texto tiene grietas en su armadura · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/048-voice-to-text/">English</option><option value="../../../fr/posts/048-voice-to-text/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>La voz a texto tiene grietas en su armadura</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-10T15:41:00Z">10 dic. 2026, 10:41 a. m. EST</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR:</strong></p>
+    <p>La voz a texto convirtió «however you want» en «hard begun» — no muy lejos, pero definitivamente no perfecto, y no sé si alguna vez podría serlo.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>He estado usando mucho la voz a texto. Acababa de usarla, y quería volver atrás y mirar el historial — quizá la aplicación está muy bien diseñada, y quizá solo está tomando tiempo. La tecnología simplemente aún no está ahí. Tomará más tiempo. No sé.</p>
+    <p>Lo que intenté decir fue «any name and just make it however you want», y se transcribió como «any name and just make it hard begun». Lo cual no está tan lejos, pero definitivamente no es perfecto. No sé si alguna vez podría ser perfecto.</p>
+    <p>Así que sí, definitivamente hay grietas en su armadura. No sé si la voz a texto de Google o Whisper lo harían mejor — probablemente debería usar Whisper de nuevo y comparar. No sé si todos están en la misma tecnología base.</p>
+    <details>
+    <summary>Los modelos</summary>
+    <p>Este es Parakeet V3 — el <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3">parakeet-tdt-0.6b-v3</a> de NVIDIA, un modelo de 600 millones de parámetros con un codificador FastConformer y un decodificador TDT (Token-and-Duration Transducer), que cubre 25 idiomas europeos, lanzado en agosto de 2025 bajo licencia CC BY 4.0. En audio inglés limpio obtiene alrededor de un 1,9% de tasa de error de palabras.</p>
+    <p>Los competidores: Whisper Large v3 de OpenAI (1.550 millones de parámetros, 99 idiomas, alrededor de un 2% de tasa de error de palabras en la misma prueba limpia) y Chirp 3 de Google (construido sobre el Universal Speech Model de Google, una API en la nube). Parakeet es el más rápido de los tres; Whisper cubre muchos más idiomas.</p>
+    <p>¿Están todos en la misma tecnología base? No realmente. Misma familia amplia — redes neuronales, linaje Transformer/Conformer — pero diferentes arquitecturas y diferentes datos de entrenamiento. Whisper es un Transformer codificador-decodificador entrenado con 680.000 horas de audio; Parakeet es un transductor entrenado con alrededor de 670.000 horas; Chirp está construido sobre el USM de Google. Así que cambiar a Whisper podría ayudar en algunas cosas, pero no es una especie diferente de tecnología.</p>
+    </details>
+    </div>
+    <p><a href="../047-two-experiments/">← Entrada anterior</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>

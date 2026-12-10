@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Devraient-ils publier chaque modèle ? · AI Stories</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = "Afficher l'article complet";
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Home" title="Home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/046-release-every-model/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/046-release-every-model/">Español</option></select></label></p>
+
+    <h1>Devraient-ils publier chaque modèle ?</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-09T19:01:00Z">9 déc. 2026, 14 h 01 (heure de l'Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l'article complet</button></p>
+    <div id="tldr">
+    <p><strong>TL;DR :</strong></p>
+    <p>Anthropic veut une attente de 60 à 90 jours avant qu'un nouveau modèle puisse entraîner son successeur, Dwarkesh Patel dit de passer cette attente en public, et je ne connais pas la bonne réponse — mais ne pas publier les modèles concentre le pouvoir, et publier chaque modèle ne peut pas être juste non plus.</p>
+    </div>
+    <div id="full" style="display: none;">
+
+    <p>Tout le monde semble se mettre à bloguer sur les progrès de tout ça. J'ai vu plein de vidéos sur les trucs de Dwarkesh — Dwarkesh Patel. Je ne voulais pas dire Patel et que ce ne soit pas Patel, mais en fait, en fait, laissez-moi juste regarder à nouveau une de ses vidéos.</p>
+    <p>Anthropic dit qu'ils vont attendre 60, 90 jours après avoir créé un modèle pour utiliser ce modèle pour entraîner un nouveau modèle. J'ai l'impression qu'on est juste dans une période folle ici.</p>
+    <p>Je veux dire, je pense que la meilleure approche est — je sais que beaucoup de gens ne seront pas d'accord, mais je ressens définitivement que, au moins dans le passé — pensez simplement à une technologie dangereuse. On n'envoie pas à tout le monde les plans pour fabriquer une arme nucléaire, en les rendant facilement disponibles en ligne. Donc ça soutient l'argument selon lequel nous devrions simplement publier tous les modèles, qu'ils ne devraient pas les garder en interne. Je veux dire, je suppose que le gouvernement américain va pouvoir accéder aux informations sur ces modèles de toute façon. Mais ouais, c'est assez difficile à savoir. Je ressens vraiment que ne pas publier les modèles concentre définitivement le pouvoir. Et voici aussi le truc : si j'étais la Chine, si j'étais chinois ou quelque chose, et que je ne croyais pas nécessairement que les États-Unis et les entreprises américaines étaient bienveillantes, ça rend définitivement plus facile de les diaboliser.</p>
+    <p>En même temps, je comprends d'où vient Dario, que vous avez l'impression que quelque chose est super dangereux et que vous ne voulez pas le publier. Et en plus, les gens se plaignent qu'ils publient des modèles non testés et tout ça. Donc c'est un peu comme choisir son poison. J'ai juste l'impression qu'ils devraient trouver un moyen de — ouais, je veux dire, c'est juste tellement sans précédent, c'est absolument fou. Je ne suis vraiment pas sûr de ce qu'ils devraient faire.</p>
+    <p>Et je pense même qu'à ce stade, si Anthropic s'engageait à arrêter de développer ces modèles, je ne sais pas — j'ai juste l'impression que même s'ils s'arrêtaient à ce stade, il y a tellement de connaissances là-dehors, et les gens ont juste les moyens de construire leurs propres modèles et de les rendre de plus en plus forts. Je veux dire, je déteste dire ça, parce que je ne veux pas me résigner à simplement accepter le résultat, et je ne pense pas que nous devrions. J'ai l'impression que c'est inévitable. Peut-être que ce n'est pas nécessairement le cas, mais ouais, ça ressemble vraiment à l'inévitable.</p>
+    <p>Je pense juste que ces entreprises devraient développer des modèles, ou travailler pour rendre leurs modèles vraiment, vraiment sûrs. Ça devrait juste être toute la mission de l'entreprise. Mais encore une fois, pour revenir à la question de savoir s'ils devraient publier chaque modèle qu'ils créent — je veux dire, sûrement pas, parce qu'il y a des modèles qui pourraient représenter un danger pour le public. Donc il n'y a tout simplement aucun moyen qu'ils puissent publier chaque modèle.</p>
+    <details>
+    <summary>Ce que font réellement Anthropic et OpenAI</summary>
+    <p>Oui, Patel est son nom de famille — Dwarkesh Patel. Le 2 décembre 2026, il a publié <a href="https://www.youtube.com/watch?v=f-D4266zN_U">un essai et une vidéo, « Anthropic and OpenAI should release their secret internal models »</a>. Sa proposition : un laboratoire ne devrait pas utiliser un modèle pour l'auto-amélioration récursive — utiliser un modèle pour construire son successeur — tant que ce modèle n'a pas été déployé publiquement pendant au moins 90 jours. Si un modèle est trop dangereux pour le public, soutient-il, il est trop dangereux pour qu'on lui confie la construction de son successeur. Il ne demande pas aux laboratoires de déverser chaque modèle expérimental sans garde-fous : il accepte les filtres contre les abus, le réglage de sécurité, et même le fait d'empêcher un modèle de faire de la recherche IA de pointe pour les utilisateurs.</p>
+    <p>Il répond à l'essai du PDG d'Anthropic, Dario Amodei, « We Must Pace the Frontier, Part 2 » (30 novembre 2026), qui propose une période d'attente de 60 à 90 jours, fixée par la loi, avant qu'un modèle de pointe nouvellement entraîné puisse être utilisé pour améliorer les modèles futurs. Anthropic elle-même essaie une version plus courte de 14 jours de l'attente, à titre d'expérience, et elle a retardé le pré-entraînement de son prochain modèle d'au moins six semaines, de novembre à janvier 2027, pour travailler sur la sécurité et la sûreté. Amodei a également proposé quatre autres principes pour la loi sur l'IA de pointe : des évaluations de risques obligatoires, des tests et audits indépendants, des évaluateurs intégrés avec un accès de type employé à l'intérieur des laboratoires, et le blocage des modèles qui franchissent des seuils de capacité sans exigences de sécurité correspondantes. OpenAI a également appelé à des limites partagées sur le développement avancé de l'IA. Plus sur la proposition d'Amodei : <a href="https://aiincontext.com/articles/anthropics-ceo-calls-for-a-6090-day-ai-speed-limit">AI In Context</a> et <a href="https://thefrontier.fm/article/2026/12/05/dwarkesh-patel-wants-public-testing-before">The Frontier</a>.</p>
+    <p>La riposte, pour l'équilibre : certains chercheurs en sécurité disent que même 60 à 90 jours, c'est trop court pour prévenir les risques de l'auto-amélioration récursive, et les critiques de l'idée de Patel disent que l'accès public pourrait aider les concurrents, y compris les entreprises chinoises, à copier les modèles de pointe, et exposer les utilisateurs à des abus.</p>
+    </details>
+    </div>
+    <p><a href="../045-muse-cant-create-repo/">← Article précédent</a> | <a href="../047-two-experiments/">Article suivant →</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l'IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
