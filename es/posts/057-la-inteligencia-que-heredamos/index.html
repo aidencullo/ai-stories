@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La inteligencia que heredamos · Contra la IA</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Mostrar solo el resumen';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Mostrar el artículo completo';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Inicio" title="Inicio"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Idioma <select onchange="location=this.value"><option value="../../../posts/057-intelligence-we-inherit/">English</option><option value="../../../fr/posts/057-lintelligence-que-nous-heritions/">Français</option><option value="./" selected>Español</option></select></label></p>
+
+    <h1>La inteligencia que heredamos</h1>
+    <p>Por Aiden Cullo</p>
+    <p><time datetime="2026-12-14T18:57:00Z">14 dic. 2026, 1:57 p. m. (hora del Este)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Mostrar el artículo completo</button></p>
+    <div id="tldr">
+      <p><strong>En resumen:</strong></p>
+      <p>El ensayo de Yudkowsky me hace preguntarme si la inteligencia pertenece realmente a una sola persona. Heredamos miles de años de descubrimientos, y eso hace difícil imaginar la distancia que podría separarnos de la IA.</p>
+    </div>
+    <div id="full" style="display: none;">
+      <p>Hace unos días escribí una primera reacción a <a href="https://www.jaegerresearchinstitute.org/articles/staring.htm"><em>Staring into the Singularity</em></a>, de Eliezer Yudkowsky. Solo había leído el comienzo, y lo que se me quedó fue la idea de que la superinteligencia podría ser inevitable. Esta es una continuación, porque la pregunta que más me interesa es qué queremos decir cuando llamamos inteligente a algo.</p>
+
+      <p>El ensayo comenzó como un manuscrito de 1996, cuando Yudkowsky tenía 17 años; la página archivada indica que se actualizó hasta mayo de 2001. Así que es una obra temprana, pero no un ensayo de instituto que se quedó intacto. Todavía no lo he terminado; estas son mis primeras impresiones. (<a href="https://www.lesswrong.com/posts/6zEtj3FJNQmvR3tdW/timeline-of-major-eliezer-yudkowsky-publications">Cronología de publicaciones</a> · <a href="https://www.jaegerresearchinstitute.org/articles/staring.htm">Ensayo archivado y fecha de revisión</a>.)</p>
+
+      <h2>Números que no podemos imaginar</h2>
+      <p>Uno de los pasajes más llamativos del ensayo recurre a números tan grandes que la intuición normal deja de servir. Se puede describir una receta compacta para un número enorme usando exponentes repetidos o las flechas de Knuth, pero la notación no hace que su tamaño se vuelva imaginable. Solo permite explicar cómo se construye.</p>
+
+      <p>Esa diferencia es parte de lo que me fascina: el número sigue siendo finito y está definido con precisión, pero puede superar por mucho lo que soy capaz de mantener en la cabeza. La notación me da un punto de apoyo sin darme una intuición. Yudkowsky usa esa brecha para sugerir lo difícil que podría ser imaginar una mente muy superior a la nuestra.</p>
+
+      <h2>La inteligencia no es solo individual</h2>
+      <p>Entonces, ¿soy más inteligente que alguien de una época muy anterior? Si me das un iPhone, probablemente pueda averiguar cómo usarlo. Eso no significa que pueda construir uno, explicar la física que lleva dentro o reproducir el trabajo que lo hizo posible. Sé usar el resultado de los descubrimientos de miles de personas porque esos conocimientos están incorporados en herramientas, lenguaje, educación y vida cotidiana.</p>
+
+      <p>Lo mismo ocurre con conocimientos básicos que ahora parecen obvios. Puedo encender un fuego, pero no descubrí el fuego ni aprendí a controlarlo desde cero. Mucho de lo que parece capacidad individual depende en realidad de otras personas: de lo que descubrieron, enseñaron y construyeron para quienes vinieron después.</p>
+
+      <p>El ejemplo de la cirugía cerebral deja más claro el límite. Un grupo de niños de doce años podría intentarlo durante muchísimo tiempo, pero no llegaría sin más, solo razonando, a practicar cirugía cerebral de forma segura. El problema requiere conocimientos, formación y métodos acumulados con el tiempo. Un esfuerzo mayor no siempre basta para cruzar una brecha si todavía faltan los conceptos o las herramientas.</p>
+
+      <h2>Qué cambia esto sobre la IA</h2>
+      <p>Por eso la comparación con la IA resulta tan extraña. Solemos imaginar una IA más inteligente como una persona parecida a nosotros, pero más rápida o con mejor memoria. Pero quizá la distancia se parezca a la que hay entre alguien que sabe usar un teléfono y todo el sistema científico, técnico e industrial que lo produjo; solo que, esta vez, la IA estaría al otro lado de la brecha.</p>
+
+      <p>No sé si la imagen de Yudkowsky sobre una inteligencia futura es correcta. Todavía no he terminado el ensayo, y una predicción antigua no demuestra que el futuro vaya a seguirla. Pero la idea que me inquieta es que quizá la inteligencia no sea un único rasgo dentro de una mente. También puede ser la estructura acumulada que permite que unas mentes construyan sobre otras.</p>
+
+      <p>Voy a terminar el ensayo hoy. Puede que cambie de opinión. Por ahora, lo más inquietante no es una predicción concreta, sino darme cuenta de cuánto de mi propia inteligencia heredé sin notarlo.</p>
+    </div>
+    <p><a href="../056-terapia-ia-chatgpt/">← Publicación anterior</a></p>
+
+    <hr />
+    <p>Aiden Cullo es ingeniero de software en Nueva York y escribe Contra la IA. Las opiniones expresadas aquí son suyas.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
