@@ -13,3 +13,20 @@ time { font-size: 0.95em; }
    Post pages carry a <time> element; the homepages and about page do not,
    so this rule leaves them alone. */
 body:has(time) > p:nth-last-of-type(2) { font-style: italic; font-size: 0.85em; }
+
+/* Consistent spacing for homepage post lists. */
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-list li {
+  line-height: 1.45;
+  margin: 0.45em 0;
+}
+
+.post-date {
+  font-size: 0.9em;
+  white-space: nowrap;
+}
