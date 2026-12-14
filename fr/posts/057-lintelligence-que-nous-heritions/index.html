@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L’intelligence dont nous héritons · Contre l’IA</title>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script>
+    function toggleMode() {
+      var t = document.getElementById('tldr');
+      var f = document.getElementById('full');
+      var b = document.getElementById('toggle');
+      if (f.style.display === 'none') {
+        f.style.display = '';
+        t.style.display = 'none';
+        b.textContent = 'Afficher le résumé seulement';
+      } else {
+        f.style.display = 'none';
+        t.style.display = '';
+        b.textContent = 'Afficher l’article complet';
+      }
+    }
+    </script>
+  </head>
+  <body>
+    <p class="nav"><a href="../../" aria-label="Accueil" title="Accueil"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a></p>
+    <p><label>Langue <select onchange="location=this.value"><option value="../../../posts/057-intelligence-we-inherit/">English</option><option value="./" selected>Français</option><option value="../../../es/posts/057-la-inteligencia-que-heredamos/">Español</option></select></label></p>
+
+    <h1>L’intelligence dont nous héritons</h1>
+    <p>Par Aiden Cullo</p>
+    <p><time datetime="2026-12-14T18:57:00Z">14 déc. 2026, 13 h 57 (heure de l’Est)</time></p>
+    <p><button id="toggle" onclick="toggleMode()">Afficher l’article complet</button></p>
+    <div id="tldr">
+      <p><strong>En bref :</strong></p>
+      <p>L’essai de Yudkowsky me fait me demander si l’intelligence appartient vraiment à une seule personne. Nous héritons de milliers d’années de découvertes, ce qui rend difficile d’imaginer l’écart qui pourrait nous séparer de l’IA.</p>
+    </div>
+    <div id="full" style="display: none;">
+      <p>Il y a quelques jours, j’ai publié une première réaction à <a href="https://www.jaegerresearchinstitute.org/articles/staring.htm"><em>Staring into the Singularity</em></a> d’Eliezer Yudkowsky. Je n’en avais lu que le début, et ce qui m’avait marqué, c’était l’idée que la superintelligence puisse être inévitable. Voici un complément : la question qui m’intéresse davantage est ce que nous voulons dire quand nous parlons d’intelligence.</p>
+
+      <p>L’essai a commencé sous forme de manuscrit en 1996, alors que Yudkowsky avait 17 ans ; la page archivée indique des révisions jusqu’en mai 2001. C’est donc un texte de jeunesse, mais pas un simple devoir de lycée resté intact. Je ne l’ai pas encore terminé : voici mes premières impressions. (<a href="https://www.lesswrong.com/posts/6zEtj3FJNQmvR3tdW/timeline-of-major-eliezer-yudkowsky-publications">chronologie de ses publications</a> · <a href="https://www.jaegerresearchinstitute.org/articles/staring.htm">essai archivé et date de révision</a>.)</p>
+
+      <h2>Des nombres impossibles à se représenter</h2>
+      <p>L’un des passages les plus frappants de l’essai fait appel à des nombres si grands que notre intuition habituelle cesse d’aider. On peut décrire un nombre immense par une recette compacte, avec des exponentiations répétées ou les flèches de Knuth, mais cette notation ne rend pas sa taille imaginable. Elle indique seulement comment le nombre est construit.</p>
+
+      <p>C’est cette différence qui me fascine : le nombre reste fini et défini avec précision, tout en dépassant largement ce que je peux garder à l’esprit. La notation me donne une prise sans me donner une intuition. Yudkowsky se sert de cet écart pour suggérer combien il pourrait nous être difficile de nous représenter un esprit très supérieur au nôtre.</p>
+
+      <h2>L’intelligence n’est pas qu’individuelle</h2>
+      <p>Suis-je plus intelligent qu’une personne d’une époque très ancienne ? Si on me donne un iPhone, je peux probablement comprendre comment m’en servir. Cela ne veut pas dire que je saurais le fabriquer, expliquer la physique qu’il renferme, ou refaire tout le travail qui l’a rendu possible. Je sais utiliser le résultat des découvertes de milliers de personnes parce que ces connaissances sont intégrées aux outils, à la langue, à l’éducation et à la vie quotidienne.</p>
+
+      <p>Il en va de même pour les connaissances élémentaires qui nous paraissent évidentes. Je peux faire du feu, mais je ne l’ai ni découvert ni appris à maîtriser à partir de rien. Une grande partie de ce qui ressemble à une capacité individuelle dépend en réalité des autres : ce qu’ils ont découvert, enseigné et construit pour la génération suivante.</p>
+
+      <p>L’exemple de la chirurgie cérébrale rend la limite plus claire. Un groupe de jeunes de douze ans pourrait essayer pendant un temps démesuré, mais il ne trouverait pas simplement, par le raisonnement, comment pratiquer une chirurgie cérébrale sans danger. Il faut des connaissances, une formation et des méthodes accumulées au fil du temps. Un effort supplémentaire ne suffit pas toujours à franchir un écart quand on ne dispose pas encore des concepts ni des outils nécessaires.</p>
+
+      <h2>Ce que cela change pour l’IA</h2>
+      <p>C’est pour cela que la comparaison avec l’IA me semble si étrange. On imagine souvent une IA plus intelligente comme une personne semblable à nous, mais plus rapide ou dotée d’une meilleure mémoire. Pourtant, l’écart pourrait ressembler à celui entre quelqu’un qui sait utiliser un téléphone et tout le système scientifique, technique et industriel qui l’a produit — sauf que, cette fois, l’IA serait de l’autre côté de l’écart.</p>
+
+      <p>Je ne sais pas si la vision de Yudkowsky sur l’intelligence future est juste. Je n’ai pas terminé l’essai, et une vieille prévision ne prouve pas que l’avenir lui donnera raison. Mais une idée me trouble : l’intelligence n’est peut-être pas un trait unique logé dans un esprit. Elle peut aussi être la structure accumulée qui permet aux esprits de s’appuyer les uns sur les autres.</p>
+
+      <p>Je vais terminer l’essai aujourd’hui. Mon avis pourrait changer. Pour l’instant, ce qui me déstabilise le plus n’est pas une prédiction précise, mais de voir combien de mon intelligence m’a été transmise sans que je m’en rende compte.</p>
+    </div>
+    <p><a href="../056-therapie-ia-chatgpt/">← Article précédent</a></p>
+
+    <hr />
+    <p>Aiden Cullo est ingénieur logiciel à New York et écrit Contre l’IA. Les opinions exprimées ici sont les siennes.</p>
+    <p>© 2026 AI Stories</p>
+  </body>
+</html>
