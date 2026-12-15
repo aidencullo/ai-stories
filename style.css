@@ -22,8 +22,8 @@ body:has(time) > p:nth-last-of-type(2) { font-style: italic; font-size: 0.85em; 
 }
 
 .post-list li {
-  line-height: 1.45;
-  margin: 0.45em 0;
+  line-height: normal;
+  margin: 0.4em 0;
 }
 
 .post-date {
