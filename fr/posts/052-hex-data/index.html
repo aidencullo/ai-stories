@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ce que mon historique de dictée dit de moi · AI Stories</title>
+    <link rel="icon" type="image/svg+xml" href="../../../favicon.svg" />
     <link rel="stylesheet" href="../../style.css" />
     <script>
     function toggleMode() {
@@ -36,15 +37,13 @@
     <p>Voice-to-text turned &#8220;however you want&#8221; into &#8220;hard begun&#8221; — not far off, but definitely not perfect, and I don&#39;t know if it ever could be.</p>
     </div>
     <div id="full" style="display: none;">
-    <p>I&#39;ve been using voice-to-text a ton. I was just using it, and I wanted to go back and look at the history — maybe the application is designed really well, and maybe it&#39;s just taking time. The tech is just not there yet. It&#39;ll take more time. I don&#39;t know.</p>
-    <p>What I tried to say was &#8220;any name and just make it however you want,&#8221; and it got transcribed as &#8220;any name and just make it hard begun.&#8221; Which is not that far off, but it definitely isn&#39;t perfect. I don&#39;t know if it ever could be perfect.</p>
-    <p>So yeah, there are definitely chinks in its armor. I don&#39;t know if Google&#39;s voice-to-text or Whisper would do better — I should probably use Whisper again and compare. I don&#39;t know if they&#39;re all on the same base technology.</p>
-    <details>
-    <summary>The models</summary>
-    <p>This is Parakeet V3 — NVIDIA&#39;s <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3">parakeet-tdt-0.6b-v3</a>, a 600-million-parameter model with a FastConformer encoder and a TDT (Token-and-Duration Transducer) decoder, covering 25 European languages, released August 2025 under a CC BY 4.0 license. On clean English audio it scores around a 1.9% word error rate.</p>
-    <p>The competitors: OpenAI&#39;s Whisper Large v3 (1.55 billion parameters, 99 languages, about 2% word error rate on the same clean test) and Google&#39;s Chirp 3 (built on Google&#39;s Universal Speech Model, a cloud API). Parakeet is the fastest of the three; Whisper covers far more languages.</p>
-    <p>Are they all the same base technology? Not really. Same broad family — neural nets, Transformer/Conformer lineage — but different architectures and different training data. Whisper is an encoder-decoder Transformer trained on 680,000 hours of audio; Parakeet is a transducer trained on around 670,000 hours; Chirp is built on Google&#39;s USM. So switching to Whisper might help on some things, but it&#39;s not a different species of technology.</p>
-    </details>
+    <p>J'ai commencé à tout dicter. La programmation, les articles de blog, la plupart de mes interactions avec les IA — s'il y a une zone de texte, je suis probablement en train de lui parler. L'application que j'utilise s'appelle Hex, avec Parakeet v3 de NVIDIA en local sur mon Mac. Aujourd'hui, j'ai extrait le fichier d'historique de l'application, parce que je voulais voir à quoi ressemble vraiment mon usage, vu de l'extérieur.</p>
+    <p>Hex n'a conservé que la dernière période, du 15 au 22 décembre 2026, mais cette semaine est un portrait fidèle. J'ai dicté 111 fois. Pas de longs discours — la dictée médiane faisait 16 mots, la moyenne 32. C'est ainsi que je travaille maintenant : de courtes rafales d'instructions, puis le silence pendant que la machine fait quelque chose, puis une autre rafale pour la corriger. La plus longue dictée faisait 197 mots, et même celle-là, c'était probablement moi qui réfléchissais à voix haute.</p>
+    <p>Presque tout va à deux endroits : 56 dictées à Muse, 52 dans Brave Browser. Une chacune à ChatGPT, OpenCode et Finder. Quoi que je me raconte sur le fait de tester toutes les IA, ma voix parle surtout à un assistant et à un navigateur.</p>
+    <p>L'habitude s'accélère encore. Une dictée le 15 décembre. Trente-cinq le 21 décembre. Cinquante-six le 22 décembre — la moitié de toute la semaine en une seule journée, surtout à éditer en lui parlant un article de journal sur les agents IA. Mes heures de dictée sont des heures de bureau : 65 des 111 sont tombées entre 14 h et 16 h, rien avant 9 h, rien après 17 h.</p>
+    <p>Près de la moitié de ce que je dicte est une question — 46 points d'interrogation sur 111 entrées. Et mes mots de contenu les plus utilisés racontent la semaine mieux que moi : « don't » 28 fois, « say » 24, « agents » et « should » 20 chacun. Je passe mes après-midis à dire à une IA ce qu'elle ne doit pas dire sur les agents.</p>
+    <p>Au total, 3 570 mots et 41,9 minutes d'audio, environ 85 mots par minute — plus lent que la parole, parce que dicter à une IA, c'est surtout faire des pauses pour voir ce qu'elle a fait. La transcription elle-même est instantanée ; l'étape de nettoyage de Hex a ajouté une médiane de 7 millisecondes. Le goulot d'étranglement dans ce flux de travail n'est pas le modèle. C'est moi, qui décide quoi dire ensuite.</p>
+    <p>J'ai écrit sur ce blog que l'IA vocale est probablement une perte de temps — un outil transitoire en attendant quelque chose qui la rendra inutile. Je le crois toujours. Mais le profil dans ce fichier est celui de quelqu'un qui a tranquillement réorganisé sa journée de travail autour de conversations avec des machines, et qui a dicté le sujet de cet article avant d'en taper un mot. L'outil transitoire est en train de gagner.</p>
     </div>
     <p><a href="../048-voice-to-text/">&#8592; Previous post</a></p>
 
